@@ -1,0 +1,55 @@
+KEMENTERIAN PENDIDIKAN TINGGI, SAINS,
+DAN TEKNOLOGI
+INSTITUT TEKNOLOGI SEPULUH NOPEMBER
+FAKULTAS TEKNOLOGI ELEKTRO DAN INFORMATIKA CERDAS
+DEPARTEMEN TEKNIK KOMPUTER
+Gedung Tower 2, Ruang Pelayanan Mahasiswa Departemen Teknik Komputer, Kampus ITS
+Sukolilo, Surabaya 60111 Kampus ITS Sukolilo Surabaya 60111
+Telepon: 031 5922936, 031 5947302, 031 5994251
+Fax: 031 5922936
+https://www.its.ac.id/komputer/ email: telematics@its.ac.id
+Surat Pengumuman
+
+Nomor : 2822/IT2.IX.5.1.3/B/TU.00.02/III/2025
+
+Open recruitment Asisten Praktikum dan Grader Mata Kuliah
+Kepada seluruh mahasiswa Teknik Komputer, dibuka kesempatan untuk menjadi asisten praktikum atau menjadi
+grader mata kuliah di Departemen Teknik Komputer untuk semester Genap tahun ajaran 2024/2025. Pendaftaran
+dibuka hingga Selasa, 18 Maret 2025 pukul 23:59 WIB. Bagi yang berminat silahkan mendaftarkan diri dengan
+melampirkan
+1. Mengisi form pendaftaran : https://its.id/RekrutmenDTKGen2425
+2. Upload transcript nilai terakhir
+Adapun posisi asisten dan grader yang dibuka dan persyaratan yang dibutuhkan adalah sebagai berikut :
+Asisten Praktikum
+1. Workshop Telematika
+a. Sudah lulus Praktikum Workshop Telematika
+b. Memiliki pengetahuan dasar soldering, design schematic, Autodesk Fusion 360
+2. Rangkaian Digital
+a. Lulus MK Rangkaian Digital minimal nilai B
+b. Lulus Praktikum Rangkaian Digital
+3. Pemrograman Lanjut
+a. Sudah lulus MK Pemrograman Lanjut dengan nilai A
+b. Lulus Praktikum Pemrograman Lanjut
+c. Bisa pemrograman C atau C++
+Grader Mata Kuliah
+1. Dasar Pemrograman
+a. Sudah lulus MK Dasar Pemrograman minimal nilai AB
+2. Pengantar Robotika
+a. Sudah lulus MK Pengantar Robotika minimal nilai B
+3. Sistem Mikroprosesor dan Mikrokontroller
+a. Sudah lulus MK Sistem Mikroprosesor dan Mikrokontroller minimal nilai AB
+Fasilitas : Insentif sesuai Standar Biaya ITS.
+Demikian pengumuman ini disampaikan untuk diperhatikan.
+Surabaya, 11 Maret 2025
+
+#
+Tembusan Yth :
+1. Kepala Bagian Tata Usaha, Layanan Terpadu dan Arsip
+Digital
+Catatan:
+• UU ITE No 11 Tahun 2008 Pasal 5 ayat 1
+"Informasi Elektronik dan/atau Dokumen Elektronik dan/atau hasil cetaknya merupakan alat bukti hukum yang sah"
+• Dokumen ini telah ditandatangani secara elektronik menggunakan sertifikat elektronik yang diterbitkan BSrE, BSSN
+• Dokumen ini dapat dibuktikan keasliannya dengan memindai QR Code
+
+

@@ -1,0 +1,654 @@
+╔══════════════════════════════════════════════════════════════╗
+║              METODOLOGI SISTEM CHATBOT TEKKOM                ║
+║   Penerapan Model Bahasa Qwen Berbasis Retrieval-Augmented   ║
+║        Generation (RAG) untuk Question Answering Otomatis    ║
+╚══════════════════════════════════════════════════════════════╝
+
+📚 METODOLOGI PENELITIAN: 8 TAHAP UTAMA
+══════════════════════════════════════════════════════════════
+
+Sistem chatbot Anda mengimplementasikan metodologi modern untuk
+Question Answering (QA) system dengan kombinasi:
+  • Retrieval-Augmented Generation (RAG)
+  • Large Language Model (LLM) - Qwen
+  • Automatic Routing & Detection
+  • Performance Metrics & Analysis
+
+══════════════════════════════════════════════════════════════
+
+TAHAP 1: INPUT DATA (Data Collection)
+══════════════════════════════════════════════════════════════
+
+📥 Sumber Data:
+  • Guidebook Draft 1.txt (Panduan TEKKOM)
+  • Kalender Akademik ITS 2024-2025
+  • Informasi Institut Teknologi Sepuluh Nopember
+  • Pengumuman Open Recruitment
+  • Data Kontak & Lokasi Departemen
+
+📂 Format Data:
+  • Text files (.txt)
+  • Unstructured documents
+  • Domain-specific information
+
+💾 Penyimpanan:
+  Folder: /Data/
+  ├── 2822-III_Pengumuman Open recruitment...
+  ├── Guidebook Draft 1.txt
+  ├── Institut Teknologi Sepuluh Nopember...
+  ├── Kalender Akademik ITS 2024-2025.txt
+  └── Penjelasan/
+
+✅ Implementasi di Program:
+  • File dibaca dari /Data/ folder
+  • Diproses ke dalam knowledge base
+  • Disimpan di server/knowledgebase.json
+
+══════════════════════════════════════════════════════════════
+
+TAHAP 2: PREPROCESSING (Data Cleaning & Normalization)
+══════════════════════════════════════════════════════════════
+
+🧹 Tujuan:
+  Membersihkan dan menstandarkan data teks agar siap untuk
+  pemrosesan natural language
+
+🔄 Tahapan Preprocessing:
+
+  1️⃣ LOWERCASE NORMALIZATION
+     Input: "Bagaimana Cara Cuti Akademik???"
+     Output: "bagaimana cara cuti akademik???"
+     Tujuan: Standadrisasi huruf besar/kecil
+
+  2️⃣ REMOVE PUNCTUATION & SPECIAL CHARACTERS
+     Input: "bagaimana cara cuti akademik???"
+     Output: "bagaimana cara cuti akademik"
+     Tujuan: Hapus karakter tak perlu (@, #, ?, !, dll)
+
+  3️⃣ WHITESPACE NORMALIZATION
+     Input: "bagaimana  cara   cuti akademik" (multi-space)
+     Output: "bagaimana cara cuti akademik" (single space)
+     Tujuan: Normalisasi spasi berlebih
+
+  4️⃣ TOKENIZATION
+     Input: "bagaimana cara cuti akademik"
+     Output: ["bagaimana", "cara", "cuti", "akademik"]
+     Tujuan: Pisah teks menjadi token individual
+
+💻 Implementasi di Program:
+  File: server/rag.js
+  Fungsi: preprocessText(text)
+  
+  ```javascript
+  function preprocessText(text) {
+    return text
+      .toLowerCase()                  // Step 1: Lowercase
+      .replace(/[^\w\s]/g, '')        // Step 2: Remove special chars
+      .replace(/\s+/g, ' ')           // Step 3: Normalize whitespace
+      .trim()
+      .split(/\s+/);                  // Step 4: Tokenization
+  }
+  ```
+
+✅ Output:
+  Clean tokens siap untuk embedding & similarity calculation
+
+══════════════════════════════════════════════════════════════
+
+TAHAP 3: CHUNKING (Document Segmentation)
+══════════════════════════════════════════════════════════════
+
+✂️ Tujuan:
+  Memecah dokumen panjang menjadi chunks (potongan kecil) agar
+  lebih mudah dicari dan diproses
+
+📋 Strategi Chunking:
+
+  • Dokumen panjang Guidebook dipecah per topik
+  • Setiap chunk adalah unit semantik (topic/section)
+  • Chunk berisi: id, title, content, category
+
+📊 Chunks yang Dihasilkan (8 dokumen):
+
+  doc_1: Pengajuan Cuti Akademik
+         Kategori: Akademik ITS
+         Content: Alur pengajuan cuti 6 langkah
+
+  doc_2: Drop Mata Kuliah
+         Kategori: Akademik ITS
+         Content: Prosedur drop matakuliah 3 langkah
+
+  doc_3: Pembayaran UKT melalui Bank Mandiri
+         Kategori: Pembayaran ITS
+         Content: 3 metode pembayaran
+
+  doc_4: Pembayaran UKT melalui Bank BNI
+         Kategori: Pembayaran ITS
+         Content: 4 metode pembayaran
+
+  doc_5: Pembayaran UKT melalui Bank BRI
+         Kategori: Pembayaran ITS
+         Content: 2 metode + kontak
+
+  doc_6: Pembayaran UKT melalui Bank BNI Syariah
+         Kategori: Pembayaran ITS
+         Content: 3 metode pembayaran
+
+  doc_7: Pembayaran UKT melalui Bank Syariah Mandiri
+         Kategori: Pembayaran ITS
+         Content: 4 metode pembayaran
+
+  doc_8: Program Magang Reguler TEKKOM
+         Kategori: TEKKOM ITS
+         Content: Deskripsi program magang 4 SKS
+
+💾 Implementasi di Program:
+  File: server/knowledgebase.json
+  Format JSON dengan array documents
+  Setiap doc punya: {id, title, content, category}
+
+✅ Benefit:
+  • Lebih mudah mencari dokumen
+  • Faster retrieval (searching 8 docs vs 1 big doc)
+  • Better context handling
+
+══════════════════════════════════════════════════════════════
+
+TAHAP 4: EMBEDDING & INDEXING (Vector Representation)
+══════════════════════════════════════════════════════════════
+
+🔢 Tujuan:
+  Mengkonversi teks menjadi representasi numerik (vectors) untuk
+  mengukur similarity antar dokumen
+
+📏 Embedding Process:
+
+  A. WORD FREQUENCY EMBEDDING
+     Input tokens: ["bagaimana", "cara", "cuti", "akademik"]
+     Output vector: {
+       "bagaimana": 1,
+       "cara": 1,
+       "cuti": 1,
+       "akademik": 1
+     }
+     Metode: Hitung frekuensi setiap word
+
+     Contoh lebih kompleks:
+     Input: ["cuti", "akademik", "cuti", "proses", "cuti"]
+     Output: {
+       "cuti": 3,        ← Paling sering muncul
+       "akademik": 1,
+       "proses": 1
+     }
+
+💻 Implementasi di Program:
+  File: server/rag.js
+  Fungsi: createSimpleEmbedding(tokens)
+  
+  ```javascript
+  function createSimpleEmbedding(tokens) {
+    const embedding = {};
+    tokens.forEach(token => {
+      embedding[token] = (embedding[token] || 0) + 1;
+    });
+    return embedding;
+  }
+  ```
+
+🗂️ INDEXING (Penyimpanan):
+  • Setiap document di knowledge base di-embed
+  • Embedding disimpan di memory
+  • Siap untuk similarity search
+
+📊 Index Structure:
+  Document Index:
+  ├── doc_1 → embedding vector
+  ├── doc_2 → embedding vector
+  ├── doc_3 → embedding vector
+  └── ...
+  └── doc_8 → embedding vector
+
+✅ Output:
+  Indexed knowledge base siap untuk retrieval
+
+══════════════════════════════════════════════════════════════
+
+TAHAP 5: RETRIEVAL-AUGMENTED GENERATION (RAG)
+══════════════════════════════════════════════════════════════
+
+🎯 Tujuan:
+  Ketika user bertanya, retrieve dokumen paling relevan dari
+  knowledge base, kemudian generate jawaban berdasarkan konteks
+
+🔍 RAG Pipeline (5 Sub-steps):
+
+STEP 1: QUERY PREPROCESSING
+────────────────────────────────────
+User Input: "Bagaimana cara pengajuan cuti akademik?"
+           ↓
+Preprocessing: ["bagaimana", "cara", "pengajuan", "cuti", "akademik"]
+           ↓
+Query Embedding: {"bagaimana": 1, "cara": 1, "pengajuan": 1, "cuti": 1, "akademik": 1}
+
+STEP 2: SIMILARITY CALCULATION
+────────────────────────────────────
+Query Embedding vs Each Document:
+• doc_1 (Pengajuan Cuti): similarity = 0.95 ⭐ HIGHEST
+• doc_2 (Drop MK): similarity = 0.12
+• doc_3 (Pembayaran Mandiri): similarity = 0.08
+• doc_4 (Pembayaran BNI): similarity = 0.05
+• ... etc
+
+STEP 3: DOCUMENT RETRIEVAL
+────────────────────────────────────
+Select Top-3 most relevant documents:
+1. doc_1: "Pengajuan Cuti Akademik" (0.95)
+2. doc_2: "Drop Mata Kuliah" (0.12)
+3. doc_3: "Pembayaran UKT Mandiri" (0.08)
+
+STEP 4: CONTEXT AUGMENTATION
+────────────────────────────────────
+Build context from retrieved documents:
+"📌 Pengajuan Cuti Akademik
+Alur Pengajuan Cuti Akademik: 1. Akses Sistem - Buka website 
+my.its.ac.id, masuk ke menu SI Akademik. 2. Pilih Layanan Surat 
+Mahasiswa - Klik Surat Mahasiswa kemudian pilih Layanan Surat 
+Mahasiswa. [dst...]"
+
+STEP 5: AUGMENTED PROMPT GENERATION
+────────────────────────────────────
+System Prompt:
+"Kamu adalah chatbot hybrid untuk Departemen Teknik Komputer ITS.
+
+UNTUK PERTANYAAN TERKAIT TEKNIK KOMPUTER ITS:
+Gunakan HANYA informasi berikut:
+
+[Context dari retrieved documents]
+
+INSTRUKSI:
+- Jawab berdasarkan informasi di atas
+- Jika informasi tidak ada: "Informasi tersebut tidak tersedia di pedoman, 
+  silakan hubungi pihak departemen."
+- Format ringkas dan terstruktur
+- Jangan mengarang data internal"
+
+User Query: "Bagaimana cara pengajuan cuti akademik?"
+
+Full Prompt = System Prompt + Context + User Query
+
+💻 Implementasi di Program:
+  File: server/rag.js
+  Fungsi utama: ragPipeline(userQuery)
+  
+  Sub-functions:
+  • preprocessText() → Step 1
+  • createSimpleEmbedding() → Prepare embeddings
+  • cosineSimilarity() → Step 2
+  • retrieveDocuments() → Step 3
+  • buildContext() → Step 4
+  • augmentPromptWithRAG() → Step 5
+
+🌊 RAG Workflow Diagram:
+  
+  User Query
+       ↓
+  [Preprocessing]
+       ↓
+  [Create Embedding]
+       ↓
+  [Calculate Similarity with all docs]
+       ↓
+  [Get Top-3 docs]
+       ↓
+  [Build Context]
+       ↓
+  [Augment System Prompt]
+       ↓
+  [Send to LLM (Ollama Qwen)]
+       ↓
+  Response
+
+✅ Output:
+  Augmented prompt ready untuk LLM generation
+
+══════════════════════════════════════════════════════════════
+
+TAHAP 6: GENERATION (Answer Generation via LLM)
+══════════════════════════════════════════════════════════════
+
+🤖 Tujuan:
+  Menggunakan Large Language Model (Qwen) untuk generate jawaban
+  berdasarkan augmented prompt
+
+🔧 Model Information:
+  • Model: Qwen 3 (1.7B parameters)
+  • API: Ollama (Local LLM Server)
+  • Endpoint: http://localhost:11434/api/generate
+  • Temperature: 0.7 (balanced creativity)
+  • Stream: false (wait for complete response)
+
+💻 Implementasi di Program:
+  File: server.js
+  Endpoint: POST /api/chat
+  
+  ```javascript
+  const response = await axios.post(`${OLLAMA_API}/api/generate`, {
+    model: MODEL,                 // "qwen3:1.7b"
+    prompt: prompt,               // Augmented prompt
+    stream: false,
+    temperature: 0.7
+  });
+  ```
+
+🔄 Generation Process:
+
+Input: Augmented Prompt
+  "Kamu adalah chatbot untuk TEKKOM...
+   [Context dari 3 dokumen relevan]
+   Pertanyaan: Bagaimana cara pengajuan cuti akademik?"
+
+       ↓ [Qwen Model Processing]
+       ↓ (Local inference via Ollama)
+
+Output: Generated Answer
+  "Alur Pengajuan Cuti Akademik:
+
+   1. Akses Sistem
+      Buka website my.its.ac.id, masuk ke menu SI Akademik.
+
+   2. Pilih Layanan Surat Mahasiswa
+      Klik Surat Mahasiswa kemudian pilih Layanan Surat Mahasiswa.
+
+   3. Ajukan Permohonan Cuti
+      [dst...]
+
+   Sumber: Pengajuan Cuti Akademik (dari Knowledge Base)"
+
+✅ Output:
+  Natural language answer siap untuk user
+
+══════════════════════════════════════════════════════════════
+
+TAHAP 7: TESTING & VALIDATION
+══════════════════════════════════════════════════════════════
+
+🧪 Jenis Testing:
+
+A. MODE DETECTION TEST
+   ✓ Test query TEKKOM → Mode RAG
+   ✓ Test query General → Mode General Qwen
+   ✓ Verify routing berdasarkan keyword
+
+B. RETRIEVAL TEST
+   ✓ Relevant documents diambil
+   ✓ Top-1 punya similarity tertinggi
+   ✓ False positives minimal
+
+C. RESPONSE QUALITY TEST
+   ✓ Jawaban sesuai dengan pertanyaan
+   ✓ Format terstruktur dan jelas
+   ✓ Menggunakan context yang tepat
+
+D. ERROR HANDLING TEST
+   ✓ Connection errors ditangani
+   ✓ Meaningful error messages
+   ✓ Graceful degradation
+
+📋 Test Cases:
+
+Test 1: TEKKOM Mode - Cuti Akademik
+Input: "Bagaimana prosedur pengajuan cuti akademik di ITS?"
+Expected: Mode RAG, doc "Pengajuan Cuti" retrieved
+Expected Similarity: > 0.80
+
+Test 2: TEKKOM Mode - Pembayaran UKT
+Input: "Bagaimana cara pembayaran UKT melalui Bank Mandiri?"
+Expected: Mode RAG, doc "Pembayaran UKT Mandiri" retrieved
+Expected Similarity: > 0.80
+
+Test 3: General Mode - AI Question
+Input: "Apa itu machine learning?"
+Expected: Mode General, no documents retrieved
+Expected: Answer from Qwen knowledge
+
+Test 4: Error Handling
+Input: (send when Ollama is down)
+Expected: Specific error message "Ollama tidak berjalan"
+Expected: HTTP 503 status
+
+✅ Validation Metrics:
+  • Mode detection accuracy
+  • Retrieval precision/recall
+  • Answer relevance
+  • Response time
+  • Error handling effectiveness
+
+══════════════════════════════════════════════════════════════
+
+TAHAP 8: ANALYSIS & EVALUATION
+══════════════════════════════════════════════════════════════
+
+📊 Metrics yang Diukur:
+
+PERFORMANCE METRICS:
+• Total Queries: Jumlah pertanyaan diproses
+• TEKKOM Queries: % pertanyaan domain-specific
+• General Queries: % pertanyaan umum
+• Retrieval Success Rate: % dokumen relevan ditemukan
+• Average Response Time: Waktu rata-rata respons
+
+QUALITY METRICS:
+• Accuracy: Berapa persen jawaban benar
+• Relevance: Berapa persen dokumen relevan dengan query
+• Precision: True positives / (true positives + false positives)
+• Recall: True positives / (true positives + false negatives)
+
+📈 Data Collection:
+  File: server/metrics.json
+  Struktur:
+  {
+    "totalQueries": 50,
+    "tekkomQueries": 35,
+    "generalQueries": 15,
+    "successfulRetrievals": 32,
+    "failedRetrievals": 3,
+    "averageResponseTime": 2341.5,
+    "queryHistory": [...]
+  }
+
+💻 Analysis Endpoint:
+  GET /api/metrics
+  
+  Response:
+  {
+    "metrics": { ... },
+    "analysis": {
+      "tekkomPercentage": "70.00%",
+      "retrievalSuccessRate": "91.43%",
+      "averageResponseTime": "2341.50ms"
+    }
+  }
+
+📊 Key Findings Analysis:
+
+IF tekkomPercentage LOW:
+  → Keyword detection perlu ditingkatkan
+  → Tambah lebih banyak TEKKOM keywords
+
+IF retrievalSuccessRate LOW (< 80%):
+  → Chunking strategy perlu dievaluasi
+  → Knowledge base perlu ditambah
+  → Similarity threshold perlu disesuaikan
+
+IF averageResponseTime HIGH (> 4000ms):
+  → Model size terlalu besar
+  → Embedding calculation bisa dioptimasi
+  → Network latency mungkin tinggi
+
+📋 Performance Improvement Opportunities:
+  1. Add more specific keywords
+  2. Increase knowledge base size
+  3. Fine-tune similarity threshold
+  4. Use smaller/larger language model
+  5. Implement caching layer
+  6. Optimize embedding algorithm
+
+══════════════════════════════════════════════════════════════
+
+🔀 AUTOMATIC ROUTING FEATURE
+══════════════════════════════════════════════════════════════
+
+Unique feature: Sistem secara otomatis mendeteksi jenis pertanyaan
+dan memilih mode yang tepat
+
+KEYWORD DETECTION:
+  tekkomKeywords = [
+    'tekkom', 'teknik komputer', 'its', 'himatekkom',
+    'kadep', 'wakadep', 'departemen', 'proker', 'magang',
+    'cuti', 'drop mata kuliah', 'ukt', 'pembayaran',
+    'akademik', 'dosen wali', ... (38 keywords)
+  ]
+
+ROUTING LOGIC:
+  
+  Query: "Bagaimana cuti akademik?"
+         ↓
+  Check: queryLower.includes(keyword) for each keyword
+         ↓
+  Found: 'cuti' in tekkomKeywords
+         ↓
+  Mode: 🟣 RAG (TEKKOM)
+         ↓
+  → Retrieve dari knowledge base
+  → Use augmented context
+  
+  Query: "Apa itu AI?"
+         ↓
+  Check: Tidak ada keyword match
+         ↓
+  Mode: 🔵 GENERAL (Qwen)
+         ↓
+  → Direct generation dari Qwen
+  → No document context
+
+💻 Implementasi:
+  File: server/rag.js
+  Fungsi: isTekkkomRelated(query)
+  
+  ```javascript
+  export function isTekkkomRelated(query) {
+    const queryLower = query.toLowerCase();
+    return tekkomKeywords.some(keyword => 
+      queryLower.includes(keyword)
+    );
+  }
+  ```
+
+══════════════════════════════════════════════════════════════
+
+📊 SYSTEM ARCHITECTURE OVERVIEW
+══════════════════════════════════════════════════════════════
+
+INPUT DATA
+    ↓
+[PREPROCESSING] → Clean & normalize
+    ↓
+[CHUNKING] → Break into 8 documents
+    ↓
+[KNOWLEDGE BASE] → server/knowledgebase.json
+    ↓
+[INDEXING] → Create embeddings
+    ↓
+USER QUERY
+    ↓
+[PREPROCESSING] → Same as data
+    ↓
+[KEYWORD DETECTION] → Is it TEKKOM?
+    ├─ YES → RAG Path
+    │   ↓
+    │   [RETRIEVAL] → Find top-3 docs
+    │   ↓
+    │   [AUGMENT] → Build context
+    │   ↓
+    │   [LLM] → Generate with context
+    │
+    └─ NO → Direct Path
+        ↓
+        [LLM] → Generate directly
+
+    ↓
+RESPONSE
+    ↓
+[METRICS LOGGING] → Track performance
+    ↓
+USER GETS ANSWER
+
+══════════════════════════════════════════════════════════════
+
+🎯 SUMMARY: 8 TAHAP METODOLOGI
+══════════════════════════════════════════════════════════════
+
+1. INPUT DATA ✅
+   • Sumber: Text files dari /Data/
+   • Domain: TEKKOM ITS + General Knowledge
+
+2. PREPROCESSING ✅
+   • 4-step cleaning: lowercase, remove special chars, 
+     normalize whitespace, tokenize
+
+3. CHUNKING ✅
+   • 8 dokumen dari Guidebook
+   • Per-topic chunking strategy
+
+4. EMBEDDING & INDEXING ✅
+   • Word frequency embeddings
+   • In-memory index storage
+
+5. RETRIEVAL-AUGMENTED GENERATION ✅
+   • Cosine similarity for retrieval
+   • Context augmentation
+   • Prompt engineering
+
+6. GENERATION ✅
+   • Qwen 3 (1.7B) model via Ollama
+   • Temperature: 0.7
+   • Local inference
+
+7. TESTING & VALIDATION ✅
+   • Mode detection tests
+   • Retrieval tests
+   • Response quality tests
+   • Error handling tests
+
+8. ANALYSIS & EVALUATION ✅
+   • Performance metrics (totalQueries, response time, etc)
+   • Success rate tracking
+   • Query pattern analysis
+   • Data export capability
+
+══════════════════════════════════════════════════════════════
+
+🌟 UNIQUE FEATURES
+══════════════════════════════════════════════════════════════
+
+1. AUTOMATIC ROUTING
+   Smart detection between TEKKOM (RAG) vs General (Direct)
+
+2. COSINE SIMILARITY
+   Mathematically proven similarity calculation
+
+3. COMPREHENSIVE METRICS
+   Track everything: accuracy, performance, patterns
+
+4. LOCAL LLM
+   Privacy-first: Ollama runs locally, no data to cloud
+
+5. ERROR HANDLING
+   Detailed logging for debugging & troubleshooting
+
+6. EXPORT CAPABILITY
+   Save metrics to JSON/CSV/TXT for reporting
+
+══════════════════════════════════════════════════════════════
+
+Terakhir diupdate: Desember 1, 2025

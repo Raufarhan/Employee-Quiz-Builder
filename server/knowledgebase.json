@@ -1,0 +1,214 @@
+{
+  "documents": [
+    {
+      "id": "doc_1",
+      "title": "Pengajuan Cuti Akademik",
+      "content": "Alur Pengajuan Cuti Akademik: 1. Akses Sistem - Buka website my.its.ac.id, masuk ke menu SI Akademik. 2. Pilih Layanan Surat Mahasiswa - Klik Surat Mahasiswa kemudian pilih Layanan Surat Mahasiswa. 3. Ajukan Permohonan Cuti - Pilih layanan Cuti, lalu klik Buat Permohonan Cuti dan lengkapi data yang dibutuhkan. 4. Persetujuan Internal - Setelah surat pengajuan cuti muncul, ajukan surat tersebut untuk mendapatkan persetujuan berurutan dari Dosen Wali, Kepala Departemen, dan Dekan Fakultas. 5. Persetujuan Universitas - Surat yang telah disetujui kemudian diajukan ke BAPKM untuk diterbitkan Surat Izin Cuti oleh Wakil Rektor Bidang Akademik. 6. Dokumen Akhir - Surat izin cuti resmi akan diberikan kepada mahasiswa sebagai bukti persetujuan cuti akademik. Informasi tambahan: Pengajuan cuti di minggu ke 0 perkuliahan, tidak perlu membayar UKT/SPP. Pengajuan cuti di minggu ke 1-4 perkuliahan, membayar 20% UKT/SPP. Pengajuan cuti di minggu ke 5 atau lebih, membayar 100% UKT/SPP.",
+      "category": "Akademik ITS"
+    },
+    {
+      "id": "doc_2",
+      "title": "Drop Mata Kuliah",
+      "content": "Prosedur Drop Mata Kuliah: 1. Konsultasi dengan Dosen Wali - Mahasiswa menemui dosen wali untuk berdiskusi mengenai alasan dan pertimbangan pengajuan drop mata kuliah. 2. Evaluasi Alasan Pengajuan - Jika alasan tidak diterima, Dosen wali akan menyarankan mahasiswa untuk tetap melanjutkan perkuliahan pada mata kuliah tersebut. Jika alasan diterima, Dosen wali akan memproses penghapusan (drop) mata kuliah melalui sistem. 3. Pembaruan di Sistem - Setelah diproses, mata kuliah yang di-drop akan otomatis terhapus dari daftar mata kuliah pada SI Akademik.",
+      "category": "Akademik ITS"
+    },
+    {
+      "id": "doc_3",
+      "title": "Pembayaran UKT melalui Bank Mandiri",
+      "content": "Pembayaran UKT (Uang Kuliah Tunggal) dapat dilakukan melalui beberapa metode di Bank Mandiri: 1. ATM Bank Mandiri - Masukkan kartu ATM dan PIN, pilih BAYAR/BELI, pilih PENDIDIKAN, masukkan kode perusahaan 10039 (ITS), masukkan Kode Bayar (91+No Pendaftaran) untuk Mahasiswa Baru dan (91+NRP) untuk Mahasiswa Lama, konfirmasi pembayaran dan simpan struk. 2. Bank Mandiri Online - Buka aplikasi mandiri online, login, pilih BAYAR - BUAT PEMBAYARAN BARU, pilih PENDIDIKAN kemudian ITS, pilih Rekening Sumber, masukkan Kode Bayar, tekan Lanjut dan Konfirmasi, masukkan MPIN Banking. 3. Teller Bank Mandiri - Datang ke Cabang Bank Mandiri, isi slip setoran atau pindah buku dengan informasi lengkap termasuk Kode Bayar 10039XXX dan Kode Bayar untuk mahasiswa.",
+      "category": "Pembayaran ITS"
+    },
+    {
+      "id": "doc_4",
+      "title": "Pembayaran UKT melalui Bank BNI",
+      "content": "Pembayaran UKT dapat dilakukan melalui Bank BNI dengan metode: 1. ATM BNI - Menu pembayaran, Biaya pendidikan, Student Payment Center (SPC), Pilih 8003 (kode ITS), masukkan Kode Bayar (91+No Pendaftaran) untuk Mahasiswa Baru dan (91+NRP) untuk Mahasiswa Lama. 2. BNI Mobile Banking - Menu pembayaran, pilih biaya pendidikan, jenis layanan pilih pembayaran, pilih perguruan tinggi (ITS), masukkan Kode Bayar. 3. BNI Internet Banking - Menu pembayaran, Biaya pendidikan, Tipe layanan pilih pembayaran, pilih perguruan tinggi (ITS), masukkan Kode Bayar. 4. Teller BNI - Silahkan menghubungi teller Bank BNI terdekat.",
+      "category": "Pembayaran ITS"
+    },
+    {
+      "id": "doc_5",
+      "title": "Pembayaran UKT melalui Bank BRI",
+      "content": "Pembayaran UKT melalui Bank BRI dapat dilakukan dengan metode: 1. Teller BRI - Masuk portal SSO ketik SPP, pilih pembayaran ITS, masukkan Kode Bayar (91+No Pendaftaran) untuk Mahasiswa Baru dan (91+NRP) untuk Mahasiswa Lama, klik cek tagihan, pilih Tunai/Debet Rekening, bayar, validasi dan print voucher. 2. ATM BRI - Masuk menu pembayaran lain, pilih pembayaran/pembelian, pilih pendidikan, pilih dari rekening tabungan, ketik 045 (kode ITS) + Kode Bayar, tekan Ya untuk membayar, transaksi selesai. Kontak BRI: KK ITS = Indah (SPV) 082119969965 & Yohana (Teller) 085730407195. Cabang BRI Surabaya Pahlawan = 0315474059 ext. 315. PIC ITS = Kiki (FO) 081234834068.",
+      "category": "Pembayaran ITS"
+    },
+    {
+      "id": "doc_6",
+      "title": "Pembayaran UKT melalui Bank BNI Syariah",
+      "content": "Pembayaran UKT melalui Bank BNI Syariah: 1. Teller BNI Syariah - Serahkan Kode Bayar (91+No Pendaftaran) untuk Mahasiswa Baru dan (91+NRP) untuk Mahasiswa Lama. 2. ATM BNI/BNI Syariah - Menu lain, Menu pembayaran, Menu berikutnya, Pilih Universitas, Student Payment Center (SPC), Masukkan No Tagihan (4024 + 91+ No Pendaftaran) atau (4024 + 91+ NRP), cek kesesuaian nominal, tekan BENAR, pilih YA BENAR, kemudian pilih Tabungan. 3. Transfer ke rekening Simsem BNI Syariah (Mobile/Internet) - Pilih menu transfer, antar BNI (atau antar Bank), input no rekening: 8350000570 atas nama BNI Syariah Dharmawangsa Surabaya, input Nominal Tagihan, input Keterangan: Nama, No pendaftaran/NRP, No HP, Fakultas, tekan Lanjut, input Password, download bukti dan kirim ke PIC: Dila (081252738284).",
+      "category": "Pembayaran ITS"
+    },
+    {
+      "id": "doc_7",
+      "title": "Pembayaran UKT melalui Bank Syariah Mandiri",
+      "content": "Pembayaran UKT melalui Bank Syariah Mandiri: 1. Teller Bank Syariah Mandiri - Isi tanggal pembayaran, nama kantor cabang, jenis transaksi (Setoran atau Pindah Buku), nama lengkap mahasiswa dan nomor telepon, sumber dana, jumlah pembayaran nominal dan terbilang, tujuan transaksi 'Pembayaran UKT Semester...', nama penerima 'ITS', nomor rekening '9132' (kode institusi) dan '91' (kode pembayaran), keterangan bank 'BSM', berita untuk penerima NRP atau nomor pendaftaran, tanda tangan penyetor. 2. ATM Bank Syariah Mandiri - Masukkan kartu ATM BSM, pilih bahasa, masukkan PIN, pilih menu utama, pembayaran/pembelian, institusi/akademik, pilih Ya untuk mencetak bukti, masukkan 9132 (Kode Institusi ITS) + Kode Bayar, konfirmasi, tekan benar. 3. Mobile Syariah Mandiri (MSM) - Pilih Pembayaran, Institusi/Akademik/Wakaf, nomor rekening sumber dana, isi Kode pembayaran, masukkan kode PIN, proses bayar, periksa form konfirmasi, tekan selanjutnya. 4. BSM Net Banking (BNB) - Menu pembayaran, pilih rekening pendebetan, Jenis Pembayaran: Institusi, Nama Lembaga: ITS, Nomor pembayaran: Kode Bayar, muncul layar verifikasi, masukkan TAN dan PIN Otorisasi, tekan Submit Pembayaran. Kontak: 031-3521258.",
+      "category": "Pembayaran ITS"
+    },
+    {
+      "id": "doc_8",
+      "title": "Program Magang Reguler TEKKOM",
+      "content": "Deskripsi: Program Magang Reguler adalah kegiatan magang yang dilakukan oleh mahasiswa sesuai dengan kurikulum Departemen Teknik Komputer Mata Kuliah Magang sejumlah 4 SKS. Pelaksanaan Program Magang Reguler dilaksanakan sekurang-kurangnya 1 bulan maksimal 2 bulan. Program ini merupakan bagian integral dari kurikulum TEKKOM ITS dan wajib diikuti oleh semua mahasiswa.",
+      "category": "TEKKOM ITS"
+    },
+    {
+      "id": "doc_9",
+      "title": "Kalender Akademik ITS 2024/2025 - Semester Gasal",
+      "content": "SEMESTER GASAL 2024/2025 (Keputusan Rektor ITS No. 86/IT2/T/HK.00.01/1/2024). PENERIMAAN MAHASISWA BARU: SNBP (Pendaftaran 14-28 Feb 2024, Pengumuman 26 Mar 2024), UTBK/SNBT (Pendaftaran 21 Mar-5 Apr 2024, Ujian 30 Apr, 2-7 Mei 2024, Pengumuman 13 Jun 2024), Seleksi Mandiri SMITS (Pendaftaran 3 Apr-31 Mei 2024, Ujian Gel 1: 24-28 Jun 2024, Gel 2: 15-16 Jul 2024), IUP Gel 1 (Pendaftaran 16 Jan-18 Feb 2024, Ujian 24 Feb, Pengumuman 3 Mei 2024), IUP Gel 2 (Pendaftaran 8 Mar-14 Apr 2024, Ujian 27 Apr 2024), IUP Gel 3 (Pendaftaran 28 Mei-23 Jun 2024, Ujian 28 Jun 2024), Program RPL (Pendaftaran 1-4 Jul 2024), Mahasiswa Internasional (Pendaftaran 20 Jan-15 Mar 2024, Seleksi 18 Mar-30 Apr 2024). KEGIATAN MAHASISWA BARU: Tes TEFL 22 Jul-1 Aug 2024, TPA 29 Jul-1 Aug 2024, Psikotes 2 Aug 2024, Pelatihan Spiritual & Kebangsaan 3-4 Aug 2024, Pengukuhan Maba S1/D4 6-7 Aug 2024, IPITS 9-11 Aug 2024, GERIGI 12-13 Aug 2024, IPF 14-16 Aug 2024, OK2BK 18-20 Aug 2024, UKM Expo 20 Aug 2024. REGISTRASI MAHASISWA LAMA: Pembayaran SPP 15 Jul-15 Aug 2024, Pengajuan aktif kuliah 26 Jul 2024, Pembayaran SPP gagal yudisium 19-23 Aug 2024. REGISTRASI AKADEMIK: Mahasiswa lama FRS & Perwalian 12-16 Aug 2024, Mahasiswa baru 19-20 Aug 2024. PERKULIAHAN: Awal kuliah 26 Aug 2024, Masa kuliah 26 Aug-13 Dec 2024, Batas ubah matkul 13 Sep 2024, Batas cuti 20 Sep 2024, Batas pembatalan matkul 1 Nov 2024, Pengisian nilai 11 Nov 2024-3 Jan 2025, IPD 25 Nov-13 Dec 2024, Evaluasi SAR 23 Dec 2024-3 Jan 2025, Ralat nilai 6-7 Jan 2025. YUDISIUM & WISUDA: Yudisium fakultas 7-8 Aug 2024, Yudisium institut 9 Aug 2024, Wisuda 130 tahap 1: 31 Aug-1 Sep 2024, Wisuda 130 tahap 2: 7-8 Sep 2024, Pelantikan insinyur 5 Oct 2024. LAIN-LAIN: Pelaporan PDDIKTI 14 Oct 2024, Dies Natalis ITS ke-64: 10 Nov 2024, SPMI 26 Aug-6 Sep 2024 (Visitasi 23 Sep-4 Oct 2024).",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_10",
+      "title": "Kalender Akademik ITS 2024/2025 - Semester Genap",
+      "content": "SEMESTER GENAP 2024/2025 (Keputusan Rektor ITS No. 86/IT2/T/HK.00.01/1/2024). PENERIMAAN MAHASISWA BARU: Pascasarjana & PPI Gel PPG/PPI (Pendaftaran 30 Sep 2024-9 Jan 2025, Ujian 13-18 Jan 2025), Internasional (Pendaftaran 16 Dec 2024, Ujian 20 Jan-14 Feb 2025). REGISTRASI: Pembayaran SPP 20 Jan-14 Feb 2025, SPP gagal yudisium 10-14 Feb 2025. PERKULIAHAN: FRS 10-14 Feb 2025, Awal kuliah 24 Feb 2025, Masa kuliah 24 Feb-20 Jun 2025, Batas ubah matkul 14 Mar 2025, Batas cuti 21 Mar 2025, Batas batal matkul 9 May 2025, Pengisian nilai 19 May-7 Jul 2025, IPD 2-20 Jun 2025, Ralat nilai 9-10 Jul 2025. YUDISIUM & WISUDA: Yudisium fakultas 4-6 Feb 2025, Yudisium institut 7 Feb 2025, Wisuda 131: 12-13 Apr 2025, Pelantikan PPI 18 Apr 2025. LAIN-LAIN: PDDIKTI 3 Mar 2025, Dies Natalis ITS 65: 10 Nov 2025, SPMI 25 Aug-5 Sep 2025 (Visitasi 22 Sep-3 Oct 2025).",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_11",
+      "title": "Jadwal FRS (Pengisian Rencana Studi)",
+      "content": "Jadwal FRS (Formulir Rencana Studi) adalah pendaftaran mata kuliah yang dilakukan setiap semester. SEMESTER GASAL 2024/2025: FRS untuk mahasiswa lama dilakukan 12-16 Aug 2024, FRS untuk mahasiswa baru dilakukan 19-20 Aug 2024. SEMESTER GENAP 2024/2025: FRS dilakukan 10-14 Feb 2025. Mahasiswa WAJIB melakukan FRS pada jadwal yang telah ditentukan agar dapat mengikuti perkuliahan. Batas untuk mengubah pilihan mata kuliah di Semester Gasal adalah 13 Sep 2024, di Semester Genap adalah 14 Mar 2025. Untuk pertanyaan lebih lanjut, hubungi bagian akademik atau dosen wali.",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_12",
+      "title": "Jadwal Ujian dan Pengisian Nilai",
+      "content": "JADWAL PENGISIAN NILAI: Semester Gasal 2024/2025: Pengisian nilai dilakukan 11 Nov 2024 sampai 3 Jan 2025, Ralat nilai 6-7 Jan 2025. Semester Genap 2024/2025: Pengisian nilai dilakukan 19 May sampai 7 Jul 2025, Ralat nilai 9-10 Jul 2025. UJIAN TENGAH SEMESTER (UTS): Semester Gasal akan dilakukan sesuai jadwal IPD (Inspirasi & Persiapan Doktor) 25 Nov-13 Dec 2024. Semester Genap akan dilakukan sesuai jadwal IPD 2-20 Jun 2025. UJIAN AKHIR SEMESTER (UAS): Jadwal akan diinformasikan oleh departemen masing-masing. Nilai akan diinputkan oleh dosen sesuai jadwal yang telah ditentukan. Mahasiswa dapat melihat nilai melalui SI Akademik my.its.ac.id setelah dosen melakukan input.",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_13",
+      "title": "Jadwal IPITS, GERIGI, IPF, OK2BK (Orientasi Mahasiswa Baru)",
+      "content": "KEGIATAN ORIENTASI MAHASISWA BARU SEMESTER GASAL 2024/2025 (Agustus 2024): IPITS (Program Pengenalan Integrasi Teknologi ITS) - 9-11 Aug 2024 (untuk semua mahasiswa baru S1/D4). GERIGI (Gerakan Revolusi Gaya Hidup) - 12-13 Aug 2024. IPF (ITS Peace Forum) - 14-16 Aug 2024. OK2BK (Orientasi Kepemimpinan & Kebersamaan Bersama Kampus) - 18-20 Aug 2024. Sebelum kegiatan-kegiatan ini, mahasiswa baru wajib mengikuti: Tes TEFL (English proficiency) - 22 Jul-1 Aug 2024, TPA (Tes Potensi Akademik) - 29 Jul-1 Aug 2024, Psikotes (Psychological test) - 2 Aug 2024, Pelatihan Spiritual & Kebangsaan - 3-4 Aug 2024, Pengukuhan Maba - 6-7 Aug 2024. UKM Expo - 20 Aug 2024. Semua kegiatan ini wajib diikuti oleh mahasiswa baru. Informasi detail akan diberikan saat pengukuhan.",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_14",
+      "title": "Batas Waktu Perubahan dan Pembatalan Mata Kuliah",
+      "content": "BATAS WAKTU PERUBAHAN MATA KULIAH: Semester Gasal 2024/2025: Batas ubah/tambah/kurang mata kuliah adalah 13 Sep 2024 (minggu ke-3 perkuliahan). Semester Genap 2024/2025: Batas ubah mata kuliah adalah 14 Mar 2025. BATAS WAKTU PEMBATALAN/DROP MATA KULIAH: Semester Gasal 2024/2025: Batas pembatalan mata kuliah adalah 1 Nov 2024. Semester Genap 2024/2025: Batas pembatalan mata kuliah adalah 9 May 2025. Jika ingin drop mata kuliah SETELAH batas, mahasiswa HARUS berkonsultasi dengan dosen wali dan mendapat persetujuan khusus. Drop mata kuliah tanpa persetujuan dapat berdampak pada nilai dan status akademik.",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_15",
+      "title": "Batas Waktu Pengajuan Cuti Akademik",
+      "content": "BATAS WAKTU PENGAJUAN CUTI AKADEMIK: Semester Gasal 2024/2025: Batas pengajuan cuti adalah 20 Sep 2024 (minggu ke-4 perkuliahan). Semester Genap 2024/2025: Batas pengajuan cuti adalah 21 Mar 2025. Pengajuan cuti SESUDAH batas waktu akan lebih sulit diproses dan mungkin tidak diterima. Mahasiswa yang ingin mengajukan cuti harus: 1. Berkonsultasi dengan dosen wali, 2. Mengajukan permohonan melalui SI Akademik (my.its.ac.id), 3. Mendapatkan persetujuan dari Dosen Wali, Kepala Departemen, dan Dekan, 4. Surat cuti diterbitkan oleh BAPKM atas nama Wakil Rektor Akademik. Informasi biaya SPP saat pengajuan cuti dapat dilihat di Guidebook Draft 1 atau tanyakan ke bagian akademik.",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_16",
+      "title": "Jadwal Wisuda dan Yudisium",
+      "content": "JADWAL WISUDA TAHUN 2024/2025 (Keputusan Rektor ITS): WISUDA 130 (Agustus-September 2024): Yudisium fakultas 7-8 Aug 2024, Yudisium institut 9 Aug 2024, Wisuda tahap 1: 31 Aug-1 Sep 2024, Wisuda tahap 2: 7-8 Sep 2024, Pelantikan Insinyur 5 Oct 2024. WISUDA 131 (April 2025): Yudisium fakultas 4-6 Feb 2025, Yudisium institut 7 Feb 2025, Wisuda 131: 12-13 Apr 2025. INFORMASI PENDAFTAR: Mahasiswa yang lulus semua mata kuliah, IPK memenuhi syarat, dan semua administrasi selesai dapat mengikuti yudisium. Daftar nama peserta wisuda akan diumumkan oleh departemen masing-masing. Pendaftaran wisuda biasanya dibuka sebelum jadwal yudisium. Untuk detail, hubungi bagian akademik departemen Anda.",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_17",
+      "title": "Jadwal Pembayaran SPP/UKT Semester Gasal",
+      "content": "PEMBAYARAN SPP/UKT SEMESTER GASAL 2024/2025: Periode pembayaran: 15 Jul - 15 Aug 2024. Mahasiswa LAMA dapat melakukan pembayaran mulai 15 Jul 2024 hingga 15 Aug 2024. Pengajuan aktif kuliah melalui SI Akademik: 26 Jul 2024. Mahasiswa yang belum melakukan pembayaran dapat tetap mengajukan aktif kuliah, namun WAJIB melunasi SPP sebelum batas 15 Aug 2024. Pembayaran SPP dapat dilakukan melalui berbagai bank: Mandiri (kode 10039), BNI (kode 8003), BRI (kode 045), BNI Syariah, atau BSM. Kode pembayaran: 91 + No Pendaftaran (mahasiswa baru) atau 91 + NRP (mahasiswa lama). Untuk detail metode pembayaran, lihat dokumen 'Pembayaran UKT melalui Bank' di knowledge base ini.",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_18",
+      "title": "Jadwal Pembayaran SPP/UKT Semester Genap",
+      "content": "PEMBAYARAN SPP/UKT SEMESTER GENAP 2024/2025: Periode pembayaran: 20 Jan - 14 Feb 2025. Mahasiswa dapat melakukan pembayaran SPP mulai 20 Jan 2025 hingga 14 Feb 2025 untuk Semester Genap 2024/2025. FRS (Pengisian Rencana Studi) akan dibuka 10-14 Feb 2025, SETELAH periode pembayaran ditutup. Direkomendasikan untuk membayar SPP di awal periode agar tidak ada hambatan dalam melakukan FRS dan registrasi akademik. Pembayaran SPP dapat dilakukan melalui ATM, Mobile Banking, Internet Banking, atau Teller dari bank-bank yang sudah ditunjuk ITS (Mandiri, BNI, BRI, BNI Syariah, BSM). Untuk pertanyaan atau masalah pembayaran, hubungi bagian keuangan atau student service center ITS.",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_19",
+      "title": "Informasi Penting - Dies Natalis dan SPMI",
+      "content": "DIES NATALIS ITS: Semester Gasal 2024/2025: Dies Natalis ITS ke-64 dirayakan 10 Nov 2024. Semester Genap 2024/2025: Dies Natalis ITS ke-65 dirayakan 10 Nov 2025. Dies Natalis adalah hari jadi ITS yang dirayakan setiap tahun dengan berbagai kegiatan akademik, olahraga, seni, dan perayaan kampus. SISTEM PENJAMINAN MUTU INTERNAL (SPMI) - AUDIT INTERNAL: Semester Gasal 2024/2025: SPMI 26 Aug-6 Sep 2024, dengan Visitasi 23 Sep-4 Oct 2024. Semester Genap 2024/2025: SPMI 25 Aug-5 Sep 2025, dengan Visitasi 22 Sep-3 Oct 2025. SPMI adalah proses evaluasi mutu internal untuk menjaga kualitas akademik dan operasional ITS. Kegiatan ini melibatkan audit ke departemen-departemen.",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_20",
+      "title": "Open Recruitment - Asisten Praktikum & Grader TEKKOM",
+      "content": "OPEN RECRUITMENT: Asisten Praktikum & Grader DTK - Semester Genap 2024/2025. Sumber: Surat Pengumuman No. 2822/IT2.IX.5.1.3/B/TU.00.02/III/2025 (11 Maret 2025). BATAS PENDAFTARAN: Hingga Selasa 18 Maret 2025 pukul 23:59 WIB. CARA PENDAFTARAN: 1. Mengisi form pendaftaran online di https://its.id/RekrutmenDTKGen2425 2. Upload transkrip nilai terakhir. POSISI YANG DIBUTUHKAN: (A) Asisten Praktikum untuk Workshop Telematika, Rangkaian Digital, Pemrograman Lanjut. (B) Grader untuk Dasar Pemrograman, Pengantar Robotika, Sistem Mikroprosesor & Mikrokontroler. FASILITAS: Mendapat insentif sesuai Standar Biaya ITS. INFORMASI DEPARTEMEN: Departemen Teknik Komputer, FTEIC-ITS Sukolilo Surabaya. Telp: 031 5922936 / 5947302 / 5994251. Email: telematics@its.ac.id. Website: https://www.its.ac.id/komputer/. Dokumen adalah surat resmi dengan tanda tangan elektronik BSrE BSSN dan berlaku sebagai alat bukti hukum (UU ITE No 11/2008).",
+      "category": "Rekrutmen & Peluang TEKKOM"
+    },
+    {
+      "id": "doc_21",
+      "title": "Persyaratan Asisten Praktikum Workshop Telematika",
+      "content": "POSISI: Asisten Praktikum Workshop Telematika. PERSYARATAN AKADEMIK: 1. Sudah lulus Praktikum Workshop Telematika. 2. Menguasai kemampuan dasar berikut: - Soldering (teknik menyolder komponen elektronik) - Design schematic (merancang skematik rangkaian) - Autodesk Fusion 360 (software desain 3D). CARA MENDAFTAR: 1. Akses form pendaftaran di https://its.id/RekrutmenDTKGen2425 2. Isi semua informasi yang diminta 3. Upload transkrip nilai terakhir 4. Submit sebelum batas 18 Maret 2025 pukul 23:59 WIB. BENEFIT: Mendapat insentif sesuai Standar Biaya ITS. HUBUNGI: Departemen Teknik Komputer, Email: telematics@its.ac.id, Telp: 031 5922936 / 5947302 / 5994251.",
+      "category": "Rekrutmen & Peluang TEKKOM"
+    },
+    {
+      "id": "doc_22",
+      "title": "Persyaratan Asisten Praktikum Rangkaian Digital",
+      "content": "POSISI: Asisten Praktikum Rangkaian Digital. PERSYARATAN AKADEMIK: 1. Lulus Mata Kuliah Rangkaian Digital dengan nilai minimal B. 2. Lulus Praktikum Rangkaian Digital. CARA MENDAFTAR: 1. Akses form pendaftaran di https://its.id/RekrutmenDTKGen2425 2. Isi semua informasi yang diminta 3. Upload transkrip nilai terakhir 4. Submit sebelum batas 18 Maret 2025 pukul 23:59 WIB. TANGGUNG JAWAB: Membantu dosen dalam kegiatan praktikum Rangkaian Digital, termasuk membimbing mahasiswa dalam eksperimen, memberikan penjelasan materi, dan mengevaluasi hasil praktikum. BENEFIT: Mendapat insentif sesuai Standar Biaya ITS. HUBUNGI: Departemen Teknik Komputer, Email: telematics@its.ac.id, Telp: 031 5922936 / 5947302 / 5994251.",
+      "category": "Rekrutmen & Peluang TEKKOM"
+    },
+    {
+      "id": "doc_23",
+      "title": "Persyaratan Asisten Praktikum Pemrograman Lanjut",
+      "content": "POSISI: Asisten Praktikum Pemrograman Lanjut. PERSYARATAN AKADEMIK: 1. Lulus Mata Kuliah Pemrograman Lanjut dengan nilai A. 2. Lulus Praktikum Pemrograman Lanjut. 3. Menguasai bahasa pemrograman C atau C++. CARA MENDAFTAR: 1. Akses form pendaftaran di https://its.id/RekrutmenDTKGen2425 2. Isi semua informasi yang diminta 3. Upload transkrip nilai terakhir 4. Submit sebelum batas 18 Maret 2025 pukul 23:59 WIB. TANGGUNG JAWAB: Membantu dosen membimbing mahasiswa dalam praktikum pemrograman lanjut, memeriksa code yang ditulis mahasiswa, memberikan feedback, dan mengevaluasi hasil praktikum. BENEFIT: Mendapat insentif sesuai Standar Biaya ITS. HUBUNGI: Departemen Teknik Komputer, Email: telematics@its.ac.id, Telp: 031 5922936 / 5947302 / 5994251.",
+      "category": "Rekrutmen & Peluang TEKKOM"
+    },
+    {
+      "id": "doc_24",
+      "title": "Persyaratan Grader Dasar Pemrograman",
+      "content": "POSISI: Grader Mata Kuliah Dasar Pemrograman. PERSYARATAN AKADEMIK: Lulus Mata Kuliah Dasar Pemrograman dengan nilai minimal AB (A atau B). CARA MENDAFTAR: 1. Akses form pendaftaran di https://its.id/RekrutmenDTKGen2425 2. Isi semua informasi yang diminta 3. Upload transkrip nilai terakhir 4. Submit sebelum batas 18 Maret 2025 pukul 23:59 WIB. TANGGUNG JAWAB GRADER: Mengoreksi dan memberikan nilai pada tugas/kuis mahasiswa, memberikan feedback konstruktif, membantu dosen dalam evaluasi pembelajaran, dan melaporkan hasil penilaian kepada dosen. BENEFIT: Mendapat insentif sesuai Standar Biaya ITS. HUBUNGI: Departemen Teknik Komputer, Email: telematics@its.ac.id, Telp: 031 5922936 / 5947302 / 5994251.",
+      "category": "Rekrutmen & Peluang TEKKOM"
+    },
+    {
+      "id": "doc_25",
+      "title": "Persyaratan Grader Pengantar Robotika",
+      "content": "POSISI: Grader Mata Kuliah Pengantar Robotika. PERSYARATAN AKADEMIK: Lulus Mata Kuliah Pengantar Robotika dengan nilai minimal B. CARA MENDAFTAR: 1. Akses form pendaftaran di https://its.id/RekrutmenDTKGen2425 2. Isi semua informasi yang diminta 3. Upload transkrip nilai terakhir 4. Submit sebelum batas 18 Maret 2025 pukul 23:59 WIB. TANGGUNG JAWAB GRADER: Mengevaluasi proyek/tugas robotika yang dikerjakan mahasiswa, memberikan nilai dan feedback, membantu dosen dalam assesment, dan mendokumentasikan hasil penilaian. BENEFIT: Mendapat insentif sesuai Standar Biaya ITS. HUBUNGI: Departemen Teknik Komputer, Email: telematics@its.ac.id, Telp: 031 5922936 / 5947302 / 5994251.",
+      "category": "Rekrutmen & Peluang TEKKOM"
+    },
+    {
+      "id": "doc_26",
+      "title": "Persyaratan Grader Sistem Mikroprosesor & Mikrokontroler",
+      "content": "POSISI: Grader Mata Kuliah Sistem Mikroprosesor & Mikrokontroler. PERSYARATAN AKADEMIK: Lulus Mata Kuliah Sistem Mikroprosesor dan Mikrokontroler dengan nilai minimal AB (A atau B). CARA MENDAFTAR: 1. Akses form pendaftaran di https://its.id/RekrutmenDTKGen2425 2. Isi semua informasi yang diminta 3. Upload transkrip nilai terakhir 4. Submit sebelum batas 18 Maret 2025 pukul 23:59 WIB. TANGGUNG JAWAB GRADER: Menilai kode/program yang ditulis mahasiswa, mengecek fungsionalitas hardware design, memberikan feedback teknis, dan melaporkan hasil evaluasi kepada dosen. BENEFIT: Mendapat insentif sesuai Standar Biaya ITS. HUBUNGI: Departemen Teknik Komputer, Email: telematics@its.ac.id, Telp: 031 5922936 / 5947302 / 5994251.",
+      "category": "Rekrutmen & Peluang TEKKOM"
+    },
+    {
+      "id": "doc_27",
+      "title": "Cara Mendaftar Rekrutmen Asisten & Grader TEKKOM",
+      "content": "PANDUAN LENGKAP PENDAFTARAN REKRUTMEN ASISTEN PRAKTIKUM & GRADER TEKKOM: STEP 1 - Buka Form Online: Akses https://its.id/RekrutmenDTKGen2425 dari web browser (disarankan Chrome atau Firefox). STEP 2 - Isi Identitas & Pilih Posisi: Isi nama lengkap, NRP, nomor telepon, dan email aktif. Pilih posisi yang ingin didaftar (Workshop Telematika, Rangkaian Digital, Pemrograman Lanjut, atau Grader untuk mata kuliah tertentu). Isi informasi akademik tambahan jika diminta. STEP 3 - Upload Transkrip: Upload file transkrip nilai terakhir dalam format PDF atau JPG. Pastikan file jelas dan terbaca. Ukuran file tidak lebih dari 5 MB (jika ada ketentuan). STEP 4 - Review & Submit: Periksa kembali semua informasi yang telah diisi. Klik tombol SUBMIT untuk mengirimkan formulir. DEADLINE: Hingga Selasa 18 Maret 2025 pukul 23:59 WIB (tidak ada perpanjangan). KONFIRMASI: Setelah submit, calon asisten/grader akan menerima konfirmasi via email yang terdaftar. Pengumuman hasil seleksi akan disampaikan melalui email atau via Whatsapp grup yang dibuat. HUBUNGI: Jika ada masalah teknis saat mendaftar, hubungi Departemen Teknik Komputer di telematics@its.ac.id atau telp 031 5922936.",
+      "category": "Rekrutmen & Peluang TEKKOM"
+    },
+    {
+      "id": "doc_28",
+      "title": "Informasi Kontak & Lokasi Departemen Teknik Komputer",
+      "content": "DEPARTEMEN TEKNIK KOMPUTER (DTK) - FTEIC, INSTITUT TEKNOLOGI SEPULUH NOPEMBER (ITS). LOKASI: Kampus ITS Sukolilo, Surabaya 60111, Jawa Timur, Indonesia. KONTAK DEPARTEMEN: Telepon: 031 5922936 / 031 5947302 / 031 5994251 (Hunting). Email: telematics@its.ac.id. Website: https://www.its.ac.id/komputer/. WEBSITE RESMI: https://www.its.ac.id (Portal ITS). JAM KERJA: Senin - Jumat: 08:00 - 16:00 WIB (Istirahat 12:00-13:00 WIB). Sabtu & Minggu: Tutup. FASILITAS: Ruang kuliah modern, laboratorium komputer, laboratorium jaringan, laboratorium sistem tertanam, ruang pertemuan, perpustakaan, area istirahat. LAYANAN: Konsultasi akademik, administrasi akademik, informasi program studi, informasi rekrutmen asisten & grader, informasi beasiswa dan bantuan keuangan.",
+      "category": "Informasi Umum TEKKOM"
+    },
+    {
+      "id": "doc_29",
+      "title": "Jadwal Libur Akademik TEKKOM ITS 2024/2025",
+      "content": "JADWAL LIBUR AKADEMIK DEPARTEMEN TEKKOM ITS 2024/2025. SEMESTER GASAL 2024/2025: Libur Perkuliahan Gasal: 13 Dec 2024 - 25 Aug 2025 (masa perkuliahan berakhir 13 Dec 2024, IPD/UTS 25 Nov-13 Dec 2024). Libur Setelah UAS: Setelah UAS Semester Gasal (13 Dec 2024), mahasiswa libur sampai dimulainya Semester Genap (24 Feb 2025). Libur Panjang: IPD (Inspirasi Persiapan Doktor) 25 Nov-13 Dec 2024 (tahap intensif ujian semester). SEMESTER GENAP 2024/2025: Libur Perkuliahan Genap: 20 Jun 2025 - 23 Aug 2025 (masa perkuliahan berakhir 20 Jun 2025, IPD/UTS 2-20 Jun 2025). Libur Setelah UAS: Setelah UAS Semester Genap (20 Jun 2025), mahasiswa libur sampai dimulainya Semester Gasal Tahun Akademik Berikutnya (sekitar akhir Aug 2025). LIBUR NASIONAL DAN PERAYAAN: Hari Raya Idul Fitri: Libur disesuaikan dengan kalender nasional Indonesia. Hari Raya Idul Adha: Libur disesuaikan dengan kalender nasional Indonesia. Tahun Baru Masehi: 1 Januari. Hari Lahir Pancasila: 1 Juni. Hari Ulang Tahun Kemerdekaan: 17 Agustus. Dies Natalis ITS: 10 November (perayaan tahunan ITS ke-64 tahun 2024, ke-65 tahun 2025). LIBUR CUTI AKADEMIK: Mahasiswa dapat mengajukan cuti akademik dengan proses persetujuan (batas pengajuan 20 Sep untuk Semester Gasal, 21 Mar untuk Semester Genap). Biaya SPP disesuaikan tergantung kapan pengajuan dilakukan. CATATAN: Jadwal libur dapat berubah sesuai keputusan Rektor ITS. Untuk informasi terbaru, periksa kalender akademik resmi di website its.ac.id atau hubungi bagian akademik TEKKOM.",
+      "category": "Kalender Akademik ITS"
+    },
+    {
+      "id": "doc_30",
+      "title": "Sejarah Institut Teknologi Sepuluh Nopember (ITS)",
+      "content": "SEJARAH INSTITUT TEKNOLOGI SEPULUH NOPEMBER (ITS). PENDIRIAN ITS: ITS didirikan pada 10 November 1957 oleh Yayasan Perguruan Tinggi Teknik (YPTT) yang diketuai oleh dr. Angka Nitisastro. Perguruan Tinggi Teknik 10 Nopember Surabaya diresmikan oleh Presiden Soekarno. Awalnya hanya memiliki dua jurusan: Teknik Sipil dan Teknik Mesin. Dies Natalis ITS pertama dilaksanakan 10 November 1960. Nama 'ITS' resmi digunakan sejak Peraturan Pemerintah No. 9 tahun 1961 (23 Maret 1961). VISI AWAL: Mendidik para pemimpin unggul di bidang sains dan teknologi untuk mengangkat Republik Indonesia menjadi negara berperadaban maju dan tinggi. PENDIRI ITS: Dilopori oleh pejuang kemerdekaan RI: dr. Angka Nitisastro, Soedjasmono, Kyai Haji Yahya Hasyim, dan didukung Roeslan Abdulgani. ALASAN PENDIRIAN: (1) Lahan Indonesia luas dengan kekayaan alam melimpah namun belum dimanfaatkan. (2) Kebutuhan tenaga insinyur sekitar 7000 untuk program pembangunan & industri di dalam negeri. (3) Perbandingan jauh dengan jumlah insinyur di negara maju dan berkembang lainnya. PERKEMBANGAN: Tahun 1961 berubah menjadi Perguruan Tinggi Negeri. Tahun 1965 membuka dua fakultas baru (Arsitektur & Ilmu Pasti Alam), total 7 fakultas. Tahun 1973-1977 menerima dana pinjaman Asian Development Bank (ADB) sebesar US$25 juta untuk pengembangan 4 fakultas. Tahun 1982 kampus Sukolilo tahap I diresmikan (27 Maret 1982). SLOGAN ETIMOLOGI: Kata 'Nopember' dalam 'ITS' tidak diubah menjadi 'November' untuk mempertahankan sejarah pemberian nama awal. REKTOR SAAT INI: Prof. Ir. Bambang Pramujati, S.T., M.Sc.Eng., Ph.D. (sejak 30 April 2024 - 2029).",
+      "category": "Informasi Umum ITS"
+    },
+    {
+      "id": "doc_31",
+      "title": "Struktur Organisasi dan Pimpinan ITS",
+      "content": "STRUKTUR PIMPINAN INSTITUT TEKNOLOGI SEPULUH NOPEMBER (ITS). REKTOR: Prof. Ir. Bambang Pramujati, S.T., M.Sc.Eng., Ph.D. (Periode: 30 April 2024 - 2029, dari Fakultas FTIRS). WAKIL REKTOR BIDANG AKADEMIK DAN KEMAHASISWAAN: Prof. Nurul Widiastuti, S.Si., M.Si., Ph.D. WAKIL REKTOR BIDANG PERENCANAAN, KEUANGAN, DAN SARANA PRASARANA: Dr. Machsus, S.T., M.T. WAKIL REKTOR BIDANG SUMBER DAYA MANUSIA, ORGANISASI, DAN TEKNOLOGI SISTEM INFORMASI: Imam Baihaqi, S.T., M.Sc., Ph.D. WAKIL REKTOR BIDANG RISET, INOVASI, KERJASAMA, DAN KEALUMNIAN: Prof. Agus Muhamad Hatta, S.T., M.Si., Ph.D. SEKRETARIS INSTITUT: Prof. Dr. Ir. Umi Laili Yuhana, S.Kom., M.Sc., CRP. DEKAN-DEKAN: Dekan FSAD (Sains & Analitika Data): Prof. Dr. Dewi Hidayati, S.Si., M.Si. Dekan FTIRS (Teknologi Industri & Rekayasa Sistem): Juwari, S.T., M.Eng., Ph.D. Dekan FTSPK (Teknik Sipil, Perencanaan & Kebumian): Prof. Adjie Pamungkas, S.T., M.Dev.Plg., Ph.D. Dekan FTK (Teknologi Kelautan): Dr.Ing. Ir. Setyo Nugroho. Dekan FTEIC (Teknologi Elektro & Informatika Cerdas): Prof. Ir. Dr. Diana Purwitasari, S.Kom., M.Sc. Dekan FDKBD (Desain Kreatif & Bisnis Digital): Ellya Zulaikha, S.T., M.Sn., Ph.D. Dekan FV (Vokasi): Prof. Dr. Wahyu Wibowo, S.Si., M.Si. Dekan FKK (Kedokteran & Kesehatan): dr. Lukman Hakim, M.Kes., Sp.U(K)., Ph.D. Dekan SIMT (Sekolah Interdisiplin Manajemen & Teknologi): Prof. Dr. Tri Arief Sardjono, S.T., M.T. KEPALA DEPARTEMEN TEKNIK KOMPUTER (FTEIC): Dr. Supeno Mardi Susiki Nugroho, S.T., M.T.",
+      "category": "Informasi Umum ITS"
+    },
+    {
+      "id": "doc_32",
+      "title": "Profil dan Data Umum Institut Teknologi Sepuluh Nopember (ITS)",
+      "content": "PROFIL INSTITUT TEKNOLOGI SEPULUH NOPEMBER (ITS). NAMA RESMI: Institut Teknologi Sepuluh Nopember (ITS), Surabaya, Indonesia. SINGKATAN: ITS. JENIS: Perguruan Tinggi Negeri Badan Hukum (PTN-BH). LEMBAGA INDUK: Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia. LOKASI: Kampus utama Sukolilo (1,8 km²), Kampus Manyar (5.176 m²), Kampus Cokroaminoto (4.000 m²). ALAMAT: Sukolilo, Surabaya 60111, Jawa Timur, Indonesia. MOTTO: 'Advancing Humanity' (Memajukan kemanusiaan). MOTTO LAMA: 'ITS Cak!' (Cerdas, Amanah, Kreatif). WARNA: Biru. MASKOT: Tugu Pahlawan. WEBSITE: https://www.its.ac.id. JUMLAH MAHASISWA (2024): 27.839 mahasiswa. - S1: 19.227 - D4: 3.219 - Magister (S2): 4.075 - Doktor (S3): 960. STAF AKADEMIK: 1.018 orang (99 profesor, 133 doktor, 434 master, dan lainnya). STAF NON-AKADEMIK: 1.101 orang. LUAS KAMPUS: Sukolilo 180 hektar dengan luas bangunan kurang lebih 150.000 m². JAM OPERASIONAL: Senin-Jumat 08:00-16:00 WIB (istirahat 12:00-13:00), Sabtu-Minggu tutup. WEBSITE RESMI: https://www.its.ac.id. PENDAFTARAN MAHASISWA: SNBP, SNBT (UTBK), Seleksi Prestasi, IUP (International Undergraduate Program), Pascasarjana, Calon Mahasiswa Asing.",
+      "category": "Informasi Umum ITS"
+    },
+    {
+      "id": "doc_33",
+      "title": "Fakultas dan Program Studi ITS 2024",
+      "content": "FAKULTAS DAN PROGRAM STUDI INSTITUT TEKNOLOGI SEPULUH NOPEMBER (ITS) 2024. ITS memiliki 8 Fakultas dan 1 Sekolah dengan 52 program studi (S1 dan D4). FAKULTAS 1 - SAINS DAN ANALITIKA DATA (FSAD): Fisika (S1,S2,S3), Matematika (S1,S2,S3), Statistika (S1 Statistika & S1 Sains Data, S2,S3), Kimia (S1,S2,S3), Biologi (S1,S2), Aktuaria (S1), Sains Analitika & Instrumen Kimia. FAKULTAS 2 - TEKNOLOGI INDUSTRI & REKAYASA SISTEM (FTIRS): Teknik Mesin (S1,S2,S3), Teknik Kimia (S1,S2,S3), Teknik Fisika (S1,S2,S3), Teknik Sistem & Industri (S1,S2,S3), Teknik Material (S1,S2), Teknik Pangan (S1). FAKULTAS 3 - TEKNIK SIPIL, PERENCANAAN & KEBUMIAN (FTSPK): Teknik Sipil (S1,S2,S3), Arsitektur (S1,S2,S3), Teknik Lingkungan (S1,S2,S3), Teknik Geomatika (S1,S2), Perencanaan Wilayah & Kota (S1,S2), Teknik Geofisika (S1). FAKULTAS 4 - TEKNOLOGI KELAUTAN (FTK): Teknik Perkapalan (S1), Teknik Sistem Perkapalan (S1,S2,S3), Teknik Kelautan (S1,S2,S3), Teknik Transportasi Laut (S1,S2), Teknik Lepas Pantai (S1). FAKULTAS 5 - TEKNOLOGI ELEKTRO & INFORMATIKA CERDAS (FTEIC): Teknik Elektro (S1,S2,S3), Teknik Informatika (S1 Teknik Informatika, S1 Rekayasa Kecerdasan Artificial, S1 Rekayasa Perangkat Lunak, S2, S3), Sistem Informasi (S1,S2,S3), Teknik Komputer (S1), Teknik Biomedik (S1), Teknologi Informasi (S1), Teknik Telekomunikasi (S1). FAKULTAS 6 - DESAIN KREATIF & BISNIS DIGITAL (FDKBD/CREABIZ): Manajemen Bisnis (S1 Bisnis, S1 Bisnis Digital, S2), Studi Pembangunan (S1), Desain Produk Industri (S1), Desain Interior (S1,S2), Desain Komunikasi Visual (S1). FAKULTAS 7 - VOKASI (FV): Teknik Infrastruktur Sipil (D4,S2), Teknik Elektro Otomasi (D4), Teknik Kimia Industri (D4), Teknik Mesin Industri (D4), Teknik Instrumentasi (D4), Statistika Bisnis (D4). FAKULTAS 8 - KEDOKTERAN & KESEHATAN (FKK): Teknologi Kedokteran (S1), Kedokteran (S1), Pendidikan Profesi Dokter. SEKOLAH - INTERDISIPLIN MANAJEMEN & TEKNOLOGI (SIMT): Manajemen Teknologi (S2,S3), Inovasi Sistem & Teknologi (S2).",
+      "category": "Informasi Umum ITS"
+    },
+    {
+      "id": "doc_34",
+      "title": "Departemen Teknik Komputer (TEKKOM) FTEIC ITS",
+      "content": "DEPARTEMEN TEKNIK KOMPUTER (TEKKOM), FAKULTAS TEKNOLOGI ELEKTRO & INFORMATIKA CERDAS (FTEIC), ITS. LOKASI: Kampus ITS Sukolilo, Surabaya. PROGRAM STUDI: Teknik Komputer - Jenjang Sarjana (S1). KEPALA DEPARTEMEN: Dr. Supeno Mardi Susiki Nugroho, S.T., M.T. SEJARAH TEKKOM: Dibuka tahun 1985 sebagai Program Studi baru di bawah Fakultas Teknologi Industri (FTI). Awalnya bernama Teknik Komputer-Informatika. Tahun 2020, saat restrukturisasi ITS, Teknik Komputer berpindah ke Fakultas Teknologi Elektro & Informatika Cerdas (FTEIC). VISI & MISI: Mendidik para pemimpin unggul di bidang teknologi komputer untuk mengangkat Republik Indonesia menjadi negara berperadaban maju dengan reputasi internasional. BIDANG STUDI: Teknik komputer mencakup desain rangkaian, pemrograman sistem, robotika, telematika, embedded system, dan teknologi terkait. PROGRAM DAN KEGIATAN TEKKOM: Program Magang Reguler (4 SKS, 1-2 bulan). Workshop Telematika. Praktikum Rangkaian Digital. Praktikum Pemrograman Lanjut. Open Recruitment Asisten Praktikum & Grader setiap semester. FASILITAS: Laboratorium komputer, Laboratorium rangkaian, Laboratorium robotika, Laboratorium embedded system, Ruang kuliah modern, Perpustakaan. ORGANISASI KEMAHASISWAAN: HMTC (Himpunan Mahasiswa Teknik Komputer-Informatika). KONTAK DEPARTEMEN: Telepon: 031 5922936 / 5947302 / 5994251. Email: telematics@its.ac.id. Website: https://www.its.ac.id/komputer/.",
+      "category": "TEKKOM ITS"
+    },
+    {
+      "id": "doc_35",
+      "title": "Fakultas Teknologi Elektro dan Informatika Cerdas (FTEIC) ITS",
+      "content": "FAKULTAS TEKNOLOGI ELEKTRO DAN INFORMATIKA CERDAS (FTEIC) - 'ELECTICS', ITS. SEJARAH FTEIC: Berdiri tahun 2020 sebagai gabungan dari 2 fakultas: Fakultas Teknologi Elektro (FTE, didirikan 1960) dan Fakultas Teknologi Informasi & Komunikasi (FTIK, didirikan berbeda waktu). FTE adalah salah satu fakultas pertama di ITS. FTIK bermula dari Program Studi Teknik Komputer di bawah Teknik Elektro (1980). Restrukturisasi tahun 2020 mempersatukan kedua fakultas menjadi FTEIC. TAGLINE: 'Bring Humanized Intelligent Technology for Society' (Bawa Teknologi Cerdas yang Berkemanusiaan untuk Masyarakat). VISI: Menjadi fakultas rujukan dalam pendidikan dan penelitian di bidang kelistrikan, elektronika, sistem dan teknologi informasi, dan komputasi dengan reputasi internasional berkontribusi pada kemanusiaan. DEKAN FTEIC: Prof. Ir. Dr. Diana Purwitasari, S.Kom., M.Sc. 6 DEPARTEMEN DI FTEIC: (1) Teknik Elektro - S1, S2, S3, ada IUP. (2) Teknik Informatika - S1 (Teknik Informatika, Rekayasa AI, Rekayasa Perangkat Lunak), S2, S3 Ilmu Komputer. (3) Sistem Informasi - S1, S2, S3, ada IUP. (4) Teknik Komputer - S1. (5) Teknik Biomedik - S1. (6) Teknologi Informasi - S1. PROGRAM STUDI BARU (2022): Telekomunikasi (S1), Teknologi Kedokteran (S1). AKREDITASI: Seluruh departemen terakreditasi A oleh BAN-PT. Departemen Sistem Informasi, Informatika, & Teknik Elektro terakreditasi AUN-QA (internasional se-Asia Tenggara). KERJASAMA INTERNASIONAL: Kumamoto University, National Cheng Kung University, UTeM, NTUST, PNU, University of Nevada Reno. INOVASI & RISET: RAISA (Robot Medical Assistance), VIOLETA (UV-Based Covid-19 Sterilization), i-Nose C-19 (Covid-19 Detector), iCar (Autonomous Car), i-Boat (Autopilot Boat). PRESTASI: Peringkat 401-500 THE Computer Science 2020. Juara 1 Asia-Pacific Robot Contest 2021. Berbagai penghargaan internasional lainnya.",
+      "category": "Informasi Umum ITS"
+    }
+  ]
+}

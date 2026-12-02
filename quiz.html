@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Quiz Builder - 99 Group</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-image: url('background.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-color: #FFF9E6;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 700px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      height: 85vh;
+      max-height: 800px;
+      overflow: hidden;
+    }
+
+    .header {
+      background: linear-gradient(135deg, rgba(255, 193, 7, 0.75) 0%, rgba(255, 179, 0, 0.75) 100%);
+      color: #333;
+      padding: 24px 20px;
+      text-align: center;
+      border-bottom: 2px solid rgba(255, 193, 7, 0.3);
+    }
+    .header h1 { font-size: 20px; font-weight: 700; letter-spacing: 0.5px; }
+    .header p { font-size: 13px; margin-top: 6px; font-weight: 500; }
+    .header a { color: #333; font-weight: 600; }
+
+    .view { flex: 1; overflow-y: auto; padding: 25px; display: none; flex-direction: column; gap: 16px; min-height: 0; background: rgba(255, 255, 255, 0.4); }
+    .view.active { display: flex; }
+
+    label { font-size: 14px; font-weight: 600; color: #444; display: block; margin-bottom: 6px; }
+    input[type="text"], select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 2px solid rgba(255, 193, 7, 0.25);
+      background: rgba(255, 250, 240, 0.7);
+      font-size: 15px;
+      font-family: inherit;
+      color: #333;
+      outline: none;
+      transition: all 0.3s;
+    }
+    input[type="text"]:focus, select:focus {
+      border-color: rgba(255, 193, 7, 0.6);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(255, 193, 7, 0.12);
+    }
+    .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .hint { font-size: 13px; color: #777; }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      padding: 6px 12px; font-size: 13px; font-weight: 500;
+      background: rgba(255, 193, 7, 0.15); color: #7a5600;
+      border: 1px solid rgba(255, 193, 7, 0.4); box-shadow: none; border-radius: 999px;
+    }
+
+    button {
+      padding: 12px 28px;
+      background: linear-gradient(135deg, rgba(255, 193, 7, 0.85) 0%, rgba(255, 179, 0, 0.85) 100%);
+      color: #111;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 600;
+      font-family: inherit;
+      transition: all 0.3s;
+      box-shadow: 0 3px 10px rgba(255, 179, 0, 0.18);
+    }
+    button:hover { transform: translateY(-2px); box-shadow: 0 5px 16px rgba(255, 179, 0, 0.25); }
+    button:active { transform: translateY(0); }
+    button:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+    button.secondary { background: rgba(255, 255, 255, 0.9); border: 2px solid rgba(255, 193, 7, 0.5); box-shadow: none; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    .error-box {
+      background: #fee2e2; color: #991b1b; border-left: 5px solid #dc2626;
+      padding: 12px 16px; border-radius: 12px; font-size: 14px; display: none;
+    }
+
+    .loading { display: none; gap: 8px; align-items: center; justify-content: center; padding: 20px; }
+    .loading.show { display: flex; }
+    .loading span {
+      width: 10px; height: 10px; border-radius: 50%;
+      background: linear-gradient(135deg, #FFC107, #FF9800);
+      animation: bounce 1.4s infinite;
+    }
+    .loading span:nth-child(2) { animation-delay: 0.2s; }
+    .loading span:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes bounce {
+      0%, 80%, 100% { opacity: 0.3; transform: scale(0.8); }
+      40% { opacity: 1; transform: scale(1); }
+    }
+
+    .progress { height: 8px; background: rgba(255, 193, 7, 0.2); border-radius: 4px; overflow: hidden; }
+    .progress-bar { height: 100%; width: 0; background: linear-gradient(135deg, #FFC107, #FF9800); transition: width 0.3s; }
+    .progress-text { font-size: 13px; color: #666; font-weight: 500; }
+
+    .question { font-size: 18px; font-weight: 600; line-height: 1.5; color: #2d3748; }
+
+    .option {
+      text-align: left; width: 100%;
+      background: rgba(255, 255, 255, 0.9);
+      border: 2px solid rgba(255, 193, 7, 0.25);
+      box-shadow: none; font-weight: 500; font-size: 15px; padding: 14px 16px; line-height: 1.5;
+    }
+    .option:hover:not(:disabled) { border-color: rgba(255, 193, 7, 0.8); }
+    .option.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; opacity: 1; }
+    .option.wrong { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; opacity: 1; }
+    .option:disabled { cursor: default; opacity: 0.85; }
+
+    .feedback {
+      display: none; background: rgba(255, 255, 255, 0.88);
+      border-left: 5px solid rgba(255, 193, 7, 0.8);
+      border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.7; color: #2d3748;
+    }
+    .feedback.show { display: block; }
+    .feedback .src { margin-top: 8px; font-size: 13px; color: #777; font-style: italic; }
+
+    .score { text-align: center; padding: 10px 0; }
+    .score .num { font-size: 56px; font-weight: 700; color: rgba(255, 160, 0, 0.95); }
+    .score .label { font-size: 15px; color: #555; font-weight: 500; }
+
+    .review-item {
+      background: rgba(255, 255, 255, 0.88); border-left: 5px solid #dc2626;
+      border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.7; color: #2d3748;
+    }
+    .review-item.ok { border-left-color: #16a34a; }
+    .review-item .q { font-weight: 600; margin-bottom: 6px; }
+    .review-item .src { font-size: 13px; color: #777; font-style: italic; margin-top: 4px; }
+
+    @media (max-width: 600px) {
+      .container { height: 92vh; max-height: none; border-radius: 15px; }
+      .row { grid-template-columns: 1fr; }
+      .question { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Employee Quiz Builder</h1>
+      <p>Kuis pengetahuan properti untuk karyawan 99 Group &middot; <a href="/">Buka chatbot</a></p>
+    </div>
+
+    <!-- 1. Form -->
+    <div class="view active" id="view-form">
+      <div>
+        <label for="topic">Topik kuis</label>
+        <input type="text" id="topic" placeholder="Contoh: Top skills of a property agent in 2025" maxlength="200">
+      </div>
+      <div class="chips" id="chips">
+        <button type="button" class="chip">Top skills of a property agent in 2025</button>
+        <button type="button" class="chip">Property market updates in Jakarta</button>
+      </div>
+      <div class="row">
+        <div>
+          <label for="count">Jumlah soal</label>
+          <select id="count">
+            <option value="5" selected>5 soal</option>
+            <option value="10">10 soal</option>
+            <option value="15">15 soal</option>
+          </select>
+        </div>
+        <div>
+          <label for="difficulty">Tingkat kesulitan</label>
+          <select id="difficulty">
+            <option value="easy">Mudah</option>
+            <option value="medium" selected>Menengah</option>
+            <option value="hard">Sulit</option>
+          </select>
+        </div>
+        <div>
+          <label for="language">Bahasa</label>
+          <select id="language">
+            <option value="id" selected>Indonesia</option>
+            <option value="en">English</option>
+          </select>
+        </div>
+      </div>
+      <div class="error-box" id="form-error"></div>
+      <div class="loading" id="loading"><span></span><span></span><span></span></div>
+      <p class="hint" id="loading-hint" style="display:none; text-align:center;">Menyusun soal dari materi, mohon tunggu...</p>
+      <div class="actions">
+        <button id="generateBtn" type="button">Buat kuis</button>
+      </div>
+    </div>
+
+    <!-- 2. Kuis -->
+    <div class="view" id="view-quiz">
+      <div class="progress-text" id="progress-text"></div>
+      <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+      <div class="question" id="question"></div>
+      <div id="options" style="display:flex; flex-direction:column; gap:10px;"></div>
+      <div class="feedback" id="feedback"></div>
+      <div class="actions">
+        <button id="nextBtn" type="button" style="display:none;">Soal berikutnya</button>
+      </div>
+    </div>
+
+    <!-- 3. Hasil -->
+    <div class="view" id="view-result">
+      <div class="score">
+        <div class="num" id="score-num"></div>
+        <div class="label" id="score-label"></div>
+      </div>
+      <div class="actions">
+        <button id="newBtn" type="button">Buat kuis baru</button>
+        <button id="csvBtn" type="button" class="secondary">Unduh CSV</button>
+      </div>
+      <div id="review" style="display:flex; flex-direction:column; gap:12px;"></div>
+    </div>
+  </div>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const views = ["form", "quiz", "result"];
+    let quiz = null;      // { topic, questions }
+    let current = 0;
+    let answers = [];     // index jawaban user per soal
+
+    function show(name) {
+      views.forEach((v) => $("view-" + v).classList.toggle("active", v === name));
+    }
+
+    function escapeHtml(text) {
+      const map = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" };
+      return String(text).replace(/[&<>"']/g, (m) => map[m]);
+    }
+
+    // Contoh topik
+    document.querySelectorAll(".chip").forEach((chip) => {
+      chip.addEventListener("click", () => { $("topic").value = chip.textContent; $("topic").focus(); });
+    });
+    $("topic").addEventListener("keydown", (e) => { if (e.key === "Enter") generate(); });
+    $("generateBtn").addEventListener("click", generate);
+
+    async function generate() {
+      const topic = $("topic").value.trim();
+      const err = $("form-error");
+      err.style.display = "none";
+      if (!topic) {
+        err.textContent = "Isi topik dulu, misalnya \"Property market updates in Jakarta\".";
+        err.style.display = "block";
+        return;
+      }
+
+      $("generateBtn").disabled = true;
+      $("loading").classList.add("show");
+      $("loading-hint").style.display = "block";
+
+      try {
+        const res = await fetch("/api/generate-quiz", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            topic,
+            count: Number($("count").value),
+            difficulty: $("difficulty").value,
+            language: $("language").value,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "Gagal membuat kuis");
+        if (!data.questions || !data.questions.length) throw new Error("Tidak ada soal yang lolos validasi. Coba topik lain.");
+
+        quiz = data;
+        current = 0;
+        answers = [];
+        show("quiz");
+        renderQuestion();
+      } catch (e) {
+        err.textContent = e.message;
+        err.style.display = "block";
+      } finally {
+        $("generateBtn").disabled = false;
+        $("loading").classList.remove("show");
+        $("loading-hint").style.display = "none";
+      }
+    }
+
+    function renderQuestion() {
+      const q = quiz.questions[current];
+      const total = quiz.questions.length;
+      $("progress-text").textContent = "Soal " + (current + 1) + " dari " + total;
+      $("progress-bar").style.width = (current / total) * 100 + "%";
+      $("question").textContent = q.question;
+      $("feedback").className = "feedback";
+      $("feedback").innerHTML = "";
+      $("nextBtn").style.display = "none";
+
+      const box = $("options");
+      box.innerHTML = "";
+      q.options.forEach((opt, i) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "option";
+        b.textContent = String.fromCharCode(65 + i) + ". " + opt;
+        b.addEventListener("click", () => choose(i));
+        box.appendChild(b);
+      });
+    }
+
+    function choose(i) {
+      const q = quiz.questions[current];
+      answers[current] = i;
+
+      document.querySelectorAll("#options .option").forEach((b, idx) => {
+        b.disabled = true;
+        if (idx === q.answer) b.classList.add("correct");
+        else if (idx === i) b.classList.add("wrong");
+      });
+
+      const ok = i === q.answer;
+      $("feedback").innerHTML =
+        "<strong>" + (ok ? "Benar." : "Kurang tepat.") + "</strong> " + escapeHtml(q.explanation) +
+        (q.evidence ? '<div class="src">Dari materi: "' + escapeHtml(q.evidence) + '"</div>' : "");
+      $("feedback").classList.add("show");
+
+      const last = current === quiz.questions.length - 1;
+      $("nextBtn").textContent = last ? "Lihat hasil" : "Soal berikutnya";
+      $("nextBtn").style.display = "inline-block";
+    }
+
+    $("nextBtn").addEventListener("click", () => {
+      if (current < quiz.questions.length - 1) {
+        current++;
+        renderQuestion();
+      } else {
+        renderResult();
+      }
+    });
+
+    function renderResult() {
+      const total = quiz.questions.length;
+      const correct = quiz.questions.filter((q, i) => answers[i] === q.answer).length;
+      $("score-num").textContent = correct + " / " + total;
+      $("score-label").textContent = "Topik: " + quiz.topic;
+
+      $("review").innerHTML = quiz.questions.map((q, i) => {
+        const ok = answers[i] === q.answer;
+        const mine = q.options[answers[i]];
+        return '<div class="review-item ' + (ok ? "ok" : "") + '">' +
+          '<div class="q">' + (i + 1) + ". " + escapeHtml(q.question) + "</div>" +
+          (ok ? "" : "<div>Jawabanmu: " + escapeHtml(mine ?? "-") + "</div>") +
+          "<div>Jawaban benar: " + escapeHtml(q.options[q.answer]) + "</div>" +
+          "<div>" + escapeHtml(q.explanation) + "</div>" +
+          (q.evidence ? '<div class="src">Dari materi: "' + escapeHtml(q.evidence) + '"</div>' : "") +
+          "</div>";
+      }).join("");
+
+      show("result");
+    }
+
+    $("newBtn").addEventListener("click", () => show("form"));
+
+    // Export CSV
+    $("csvBtn").addEventListener("click", () => {
+      const cell = (v) => '"' + String(v ?? "").replace(/"/g, '""') + '"';
+      const header = ["No", "Soal", "A", "B", "C", "D", "Jawaban benar", "Penjelasan", "Kutipan materi"];
+      const rows = quiz.questions.map((q, i) =>
+        [i + 1, q.question, ...q.options, String.fromCharCode(65 + q.answer), q.explanation, q.evidence].map(cell).join(",")
+      );
+      const csv = "\uFEFF" + [header.map(cell).join(","), ...rows].join("\n");
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+      a.download = "quiz-" + quiz.topic.slice(0, 30).replace(/[^a-z0-9]+/gi, "-") + ".csv";
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+
+    window.addEventListener("load", () => $("topic").focus());
+  </script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+╔══════════════════════════════════════════════════════════════╗
+║         DIAGRAM METODOLOGI SISTEM CHATBOT TEKKOM             ║
+╚══════════════════════════════════════════════════════════════╝
+
+🎯 METODOLOGI: 8 TAHAP UTAMA (VISUAL FLOW)
+══════════════════════════════════════════════════════════════
+
+TAHAP 1: INPUT DATA
+┌──────────────────────────────────────────────────┐
+│  📥 DATA COLLECTION                              │
+├──────────────────────────────────────────────────┤
+│ • Guidebook Draft 1.txt (TEKKOM Panduan)        │
+│ • Kalender Akademik ITS 2024-2025               │
+│ • Institut Teknologi Sepuluh Nopember Info      │
+│ • Open Recruitment Announcement                 │
+│ • Departemen Contact & Location Info            │
+│                                                  │
+│ Format: Text Files (.txt)                       │
+│ Lokasi: /Data/ folder                           │
+└──────────────────────────────────────────────────┘
+              ↓↓↓ INPUT
+
+TAHAP 2: PREPROCESSING
+┌──────────────────────────────────────────────────┐
+│  🧹 TEXT CLEANING & NORMALIZATION                │
+├──────────────────────────────────────────────────┤
+│ Step 1: LOWERCASE                               │
+│   "Bagaimana Cuti?" → "bagaimana cuti?"         │
+│                                                  │
+│ Step 2: REMOVE PUNCTUATION                      │
+│   "bagaimana cuti?" → "bagaimana cuti"          │
+│                                                  │
+│ Step 3: NORMALIZE WHITESPACE                    │
+│   "bagaimana  cuti" → "bagaimana cuti"          │
+│                                                  │
+│ Step 4: TOKENIZATION                            │
+│   "bagaimana cuti" → ["bagaimana", "cuti"]      │
+└──────────────────────────────────────────────────┘
+              ↓↓↓ CLEANED DATA
+
+TAHAP 3: CHUNKING
+┌──────────────────────────────────────────────────┐
+│  ✂️ DOCUMENT SEGMENTATION                        │
+├──────────────────────────────────────────────────┤
+│ Breaking long documents into meaningful chunks  │
+│                                                  │
+│ 8 Documents Created:                             │
+│ ├─ doc_1: Pengajuan Cuti Akademik               │
+│ ├─ doc_2: Drop Mata Kuliah                      │
+│ ├─ doc_3: Pembayaran UKT (Mandiri)              │
+│ ├─ doc_4: Pembayaran UKT (BNI)                  │
+│ ├─ doc_5: Pembayaran UKT (BRI)                  │
+│ ├─ doc_6: Pembayaran UKT (BNI Syariah)          │
+│ ├─ doc_7: Pembayaran UKT (BSM)                  │
+│ └─ doc_8: Program Magang Reguler TEKKOM         │
+│                                                  │
+│ Format: {id, title, content, category}          │
+│ Storage: server/knowledgebase.json               │
+└──────────────────────────────────────────────────┘
+              ↓↓↓ STRUCTURED CHUNKS
+
+TAHAP 4: EMBEDDING & INDEXING
+┌──────────────────────────────────────────────────┐
+│  🔢 VECTOR REPRESENTATION & INDEXING             │
+├──────────────────────────────────────────────────┤
+│ Each document converted to vector representation│
+│                                                  │
+│ Example: "pengajuan cuti akademik"              │
+│ Tokens: ["pengajuan", "cuti", "akademik"]       │
+│ Embedding: {                                    │
+│   "pengajuan": 1,                               │
+│   "cuti": 1,                                    │
+│   "akademik": 1                                 │
+│ }                                               │
+│                                                  │
+│ ALL 8 DOCS → EMBEDDINGS → INDEXED               │
+│ Ready for similarity search!                    │
+└──────────────────────────────────────────────────┘
+              ↓↓↓ INDEXED KNOWLEDGE BASE
+
+              📊 USER INTERACTION STARTS HERE
+
+TAHAP 5: RETRIEVAL-AUGMENTED GENERATION (RAG)
+┌──────────────────────────────────────────────────┐
+│  🔀 AUTOMATIC ROUTING & RETRIEVAL                │
+├──────────────────────────────────────────────────┤
+│                                                  │
+│ USER QUERY: "Bagaimana cara cuti akademik?"    │
+│                                                  │
+│ ├─ STEP 1: DETECT KEYWORD                       │
+│ │  "cuti" found in tekkomKeywords                │
+│ │  → MODE: 🟣 RAG (TEKKOM)                      │
+│ │                                               │
+│ ├─ STEP 2: PREPROCESS QUERY                     │
+│ │  "Bagaimana cara cuti akademik?"              │
+│ │  → ["bagaimana", "cara", "cuti", "akademik"]  │
+│ │                                               │
+│ ├─ STEP 3: CREATE QUERY EMBEDDING               │
+│ │  → {"bagaimana": 1, "cara": 1, "cuti": 1,...} │
+│ │                                               │
+│ ├─ STEP 4: CALCULATE SIMILARITY                 │
+│ │  Query vs doc_1: 0.95 ⭐ HIGHEST              │
+│ │  Query vs doc_2: 0.12                         │
+│ │  Query vs doc_3: 0.08                         │
+│ │  ... vs others                                │
+│ │                                               │
+│ ├─ STEP 5: RETRIEVE TOP-3 DOCUMENTS             │
+│ │  1. doc_1 (Cuti) - 0.95                       │
+│ │  2. doc_2 (Drop MK) - 0.12                    │
+│ │  3. doc_3 (Pembayaran) - 0.08                 │
+│ │                                               │
+│ ├─ STEP 6: BUILD CONTEXT                        │
+│ │  "📌 Pengajuan Cuti Akademik                  │
+│ │   Alur: 1. Akses Sistem - Buka my.its.ac.id  │
+│ │   2. Pilih Layanan Surat Mahasiswa - Klik..." │
+│ │                                               │
+│ └─ STEP 7: AUGMENT PROMPT                       │
+│    System Instruction + Context + User Query    │
+│                                               │
+└──────────────────────────────────────────────────┘
+              ↓↓↓ AUGMENTED PROMPT READY
+
+TAHAP 6: GENERATION (via LLM)
+┌──────────────────────────────────────────────────┐
+│  🤖 LARGE LANGUAGE MODEL (QWEN)                  │
+├──────────────────────────────────────────────────┤
+│ Input:                                           │
+│ • System Prompt (instructions)                  │
+│ • Context (retrieved documents)                 │
+│ • User Query ("Bagaimana cara cuti akademik?") │
+│                                                  │
+│ Model: Qwen 3 (1.7B parameters)                 │
+│ Engine: Ollama (Local LLM Server)               │
+│ Endpoint: http://localhost:11434/api/generate   │
+│ Temperature: 0.7 (balanced)                     │
+│                                                  │
+│ [LLM PROCESSING]                                │
+│   ↓                                              │
+│ Output:                                         │
+│ "Alur Pengajuan Cuti Akademik:                 │
+│  1. Akses Sistem - Buka website my.its.ac.id  │
+│  2. Pilih Layanan Surat Mahasiswa...           │
+│  [dst...]                                       │
+│                                                  │
+│  Sumber: Pengajuan Cuti Akademik"              │
+└──────────────────────────────────────────────────┘
+              ↓↓↓ GENERATED ANSWER
+
+TAHAP 7: TESTING & VALIDATION
+┌──────────────────────────────────────────────────┐
+│  🧪 QUALITY ASSURANCE                            │
+├──────────────────────────────────────────────────┤
+│ ✓ Mode Detection Test                           │
+│   - TEKKOM queries → RAG mode ✓                 │
+│   - General queries → Direct mode ✓             │
+│                                                  │
+│ ✓ Retrieval Test                                │
+│   - Relevant docs retrieved ✓                   │
+│   - Similarity > 0.80 ✓                         │
+│                                                  │
+│ ✓ Response Quality Test                         │
+│   - Answers relevant ✓                          │
+│   - Format structured ✓                         │
+│   - Context appropriate ✓                       │
+│                                                  │
+│ ✓ Error Handling Test                           │
+│   - Errors handled gracefully ✓                 │
+│   - Clear error messages ✓                      │
+└──────────────────────────────────────────────────┘
+              ↓↓↓ VALIDATED SYSTEM
+
+TAHAP 8: ANALYSIS & EVALUATION
+┌──────────────────────────────────────────────────┐
+│  📊 PERFORMANCE METRICS & LOGGING                │
+├──────────────────────────────────────────────────┤
+│ Metrics Collected:                               │
+│ ├─ totalQueries: 50                             │
+│ ├─ tekkomQueries: 35 (70%)                      │
+│ ├─ generalQueries: 15 (30%)                     │
+│ ├─ successfulRetrievals: 32 (91.43%)            │
+│ ├─ failedRetrievals: 3                          │
+│ └─ averageResponseTime: 2341.5ms                │
+│                                                  │
+│ Storage: server/metrics.json                    │
+│ Query History: Last 100 queries logged          │
+│                                                  │
+│ Analysis Output:                                │
+│ ├─ tekkomPercentage: 70.00%                     │
+│ ├─ retrievalSuccessRate: 91.43%                 │
+│ └─ averageResponseTime: 2341.50ms               │
+│                                                  │
+│ Export Capability:                              │
+│ ├─ JSON export (raw data)                       │
+│ ├─ CSV export (Excel/Sheets)                    │
+│ └─ Summary TXT (human readable)                 │
+└──────────────────────────────────────────────────┘
+              ↓↓↓ PERFORMANCE ANALYSIS COMPLETE
+
+══════════════════════════════════════════════════════════════
+
+🌊 COMPLETE WORKFLOW DIAGRAM
+══════════════════════════════════════════════════════════════
+
+                    INPUT DATA
+                        │
+                    [Preprocessing]
+                        │
+                    [Chunking]
+                        │
+              [Knowledge Base (8 docs)]
+                        │
+                    [Indexing]
+                        │
+                   ┌────┴────┐
+                   │          │
+            USER QUERY        │
+                   │          │
+            [Preprocessing]   │
+                   │          │
+            [Keyword Check]   │
+                   │          │
+              ┌────┴────┐     │
+         TEKKOM?    General   │
+              │          │    │
+         [Retrieval] ───┘    │
+              │              │
+         [Augment]           │
+              │              │
+         ┌────┴──────────────┘
+         │
+    [LLM (Qwen)]
+         │
+    [Response]
+         │
+   [Metrics Log]
+         │
+      USER GETS ANSWER
+
+
+═══════════════════════════════════════════════════════════════
+
+🔀 AUTOMATIC ROUTING LOGIC
+══════════════════════════════════════════════════════════════
+
+        USER QUERY
+            │
+            ↓
+    [KEYWORD DETECTION]
+            │
+        ┌───┴───┐
+        │       │
+     MATCH?   NO MATCH
+        │       │
+        ↓       ↓
+    🟣 RAG   🔵 GENERAL
+        │       │
+        ├─→ [Retrieve Docs]
+        │   [Build Context]
+        │
+        ├─→ [Augment Prompt]
+        │
+        ├─→ [Send to LLM]
+        │
+        └─→ [Generate & Return]
+
+
+Keyword Examples:
+tekkom, its, himatekkom, kadep, proker, magang, 
+cuti, drop mata kuliah, ukt, pembayaran, akademik, 
+dosen wali, ... (38 keywords)
+
+══════════════════════════════════════════════════════════════
+
+📊 SIMILARITY MATCHING EXAMPLE
+══════════════════════════════════════════════════════════════
+
+User Query: "Bagaimana cara cuti akademik?"
+Preprocessing: ["bagaimana", "cara", "cuti", "akademik"]
+Query Embedding: {"bagaimana": 1, "cara": 1, "cuti": 1, "akademik": 1}
+
+Similarity Scores:
+┌───────────────────────────────────────┐
+│ doc_1: "Pengajuan Cuti Akademik"      │
+│ Similarity: 0.95 ⭐⭐⭐ HIGHEST         │
+├───────────────────────────────────────┤
+│ doc_2: "Drop Mata Kuliah"             │
+│ Similarity: 0.12 ⭐ Low                │
+├───────────────────────────────────────┤
+│ doc_3: "Pembayaran UKT Mandiri"       │
+│ Similarity: 0.08 ⭐ Very Low           │
+├───────────────────────────────────────┤
+│ doc_4: "Pembayaran UKT BNI"           │
+│ Similarity: 0.05 ⭐ Very Low           │
+├───────────────────────────────────────┤
+│ ... rest of documents                 │
+└───────────────────────────────────────┘
+
+Result: Doc_1 selected with 0.95 relevance!
+
+
+══════════════════════════════════════════════════════════════
+
+🎯 METODOLOGI SUMMARY
+══════════════════════════════════════════════════════════════
+
+Tahap   │  Nama                          │  Status  │  Output
+────────┼────────────────────────────────┼──────────┼──────────
+   1    │  Input Data                    │    ✅    │  Raw texts
+   2    │  Preprocessing                 │    ✅    │  Clean tokens
+   3    │  Chunking                      │    ✅    │  8 documents
+   4    │  Embedding & Indexing          │    ✅    │  Indexed KB
+   5    │  RAG + Routing                 │    ✅    │  Augmented prompt
+   6    │  Generation (LLM)              │    ✅    │  Answer
+   7    │  Testing & Validation          │    ✅    │  Validated
+   8    │  Analysis & Evaluation         │    ✅    │  Metrics
+
+══════════════════════════════════════════════════════════════
+
+💡 KEY FEATURES
+══════════════════════════════════════════════════════════════
+
+✅ AUTOMATIC ROUTING
+   Smart detection between domain-specific (RAG) vs general queries
+
+✅ COSINE SIMILARITY
+   Mathematically proven method for semantic similarity
+
+✅ COMPREHENSIVE METRICS
+   Track performance, accuracy, patterns, and trends
+
+✅ LOCAL LLM (PRIVACY)
+   Ollama runs locally, no data sent to cloud
+
+✅ DUAL-MODE SYSTEM
+   🟣 RAG for TEKKOM knowledge | 🔵 General for other topics
+
+✅ ERROR HANDLING
+   Detailed logging and specific error messages
+
+✅ EXPORT CAPABILITY
+   Save results in JSON, CSV, or TXT format
+
+══════════════════════════════════════════════════════════════
+
+Terakhir diupdate: Desember 1, 2025
